@@ -1,0 +1,34 @@
+ACE FINANCIAL — SHARED DATABASE CUSTOMER/AGENT/ADMIN BUILD
+
+The customer portal now uses the same JsonBin record as the Agent and Admin portals for the following customer features:
+
+- Customer sign-in and customer profile/account data.
+- Standard transfers (existing shared pendingTransfers workflow).
+- Bill payee creation/removal, bill-payment requests, and scheduled bill records.
+- Wire transfer requests (shared pending transfer queue).
+- Mobile-check deposit requests and cash-deposit code records.
+- Savings goals: create, contribute, withdraw, delete; savings balance and goal allocations persist on the customer record.
+- Crypto buy/sell requests; approved trades update persisted crypto holdings, crypto activity, and the linked cash account balance.
+- Customer messages and read status.
+
+ADMIN/AGENT REVIEW
+- Bill payments, deposits, and crypto trades are stored as pending records in the shared `pendingTransfers` collection.
+- Admin and agents with the existing approveTransfers permission can review/approve them.
+- Approval applies the balance/holdings update and writes a shared transaction and customer notification.
+- Declining a request removes it without changing the customer's balance.
+
+IMPORTANT OPERATIONAL LIMITS
+- This is a shared-database demo/workflow integration, not a connection to ACH, SWIFT, biller networks, card processors, a crypto exchange, or real ATM/check-deposit infrastructure.
+- External bill and wire payments are requests only. An administrator/authorized agent must review them; approval records an internal ledger action and does not transmit funds to an external bank or biller.
+- Mobile check photos are not uploaded to a secure document store by this static site. The database stores the deposit request metadata only. Cash deposit codes are persisted records but are not redeemable at a real ATM without an ATM/backend integration.
+- Crypto quotes are sourced by the existing browser-side price display. Trades are queued for review; no exchange execution or custody is provided.
+- Scheduled bill payments are saved as scheduled records but are not automatically executed by a scheduler.
+- JsonBin access credentials and the current route/authentication code are present in browser-delivered HTML. This is not safe for real customer data or real money. Before production, move database credentials and all financial operations to a secured server-side API, add atomic/transaction-safe writes, rate limiting, stronger authentication, audit controls, and external payment-provider integrations. Rotate the exposed JsonBin key after migrating.
+
+DEPLOYMENT
+1. Upload the contents of this ZIP to the Customer/Agent hosting location, preserving the images/ and fonts/ folders.
+2. Deploy `ace-financial-fully-connected-admin.html` separately as the Admin portal.
+3. All three portals must use the same JsonBin Bin ID and Access Key. Do not change only one portal's configuration.
+4. Test using non-real demo accounts and small sample values. Do not use real customer credentials or funds.
+
+Validation performed: JavaScript syntax checks passed for all inline scripts in customer, agent, and admin HTML. Live JsonBin and external payment rails were not exercised in this environment.

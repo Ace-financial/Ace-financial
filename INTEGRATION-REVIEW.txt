@@ -1,0 +1,27 @@
+ACE FINANCIAL — INTEGRATION REVIEW (INTERIM BUILD)
+
+Included:
+- index.html (customer portal; schema alignment + message-read endpoint fix)
+- agent.html (original agent portal)
+- images/ and fonts/ (original assets)
+
+Separate file:
+- admin_permissions_extended.html (admin portal; deployment note added)
+
+Shared JsonBin configuration found in all three files:
+- Bin ID: 6b0ef0e89ae09061bb8f67e0
+- Access key: same value in all three source files
+- Admin/agent/customer backend data structures were compared.
+- Admin and agent share the same DATA_KEYS and PERM_KEYS.
+- Customer DATA_KEYS has been aligned with the admin/agent schema.
+
+Important deployment blocker:
+The customer-facing UI in index.html still uses its own in-memory/local demo account model for its normal customer login, signup, and most dashboard actions. The JsonBin customer API routes exist in the file, but the main customer login form does not call those routes. Therefore the customer portal is NOT yet fully connected to the same live JsonBin records as Admin and Agent. Agent/admin actions cannot reliably appear in the customer's actual dashboard until that customer UI is migrated to the JsonBin API.
+
+Validation:
+- JavaScript syntax check passed for customer, agent, and admin HTML scripts.
+- No live JsonBin request or real account transaction was executed during this review.
+- This is an interim reviewed build, not a production integration certification.
+
+Security:
+The JsonBin access key is embedded in browser-delivered HTML in all three portals. Anyone who can inspect the deployed source can retrieve it. A production financial system should move privileged database access behind a server-side API and enforce permissions there. Do not treat client-side permission checks as secure authorization.
