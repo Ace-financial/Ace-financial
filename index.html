@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#55b9ed">
+<meta name="theme-color" content="#1A5388">
 <meta name="description" content="Ace Financial — Secure financial services, recovery support and financial growth solutions.">
 <title>Ace Financial | Secure. Reliable. Financial Confidence.</title>
 <style>#view-marketing{--sky:#55b9ed;--sky-deep:#168bc9;--sky-pale:#e9f7ff;--gold:#d7ad45;--gold-light:#f4dfa0;--white:#fff;--ink:#17364a;--muted:#607789;--line:#dceaf2;--bg:#f5fbff;--shadow:0 14px 38px rgba(25,103,145,.10)}
@@ -2427,8 +2427,8 @@ setTimeout(done,12000);}}catch(e){}})();
 <style>
 /* plain CSS on purpose: it must work before the Tailwind CDN has compiled, so the public site never flashes while a signed-in session is restored */
 html.restoring #view-marketing{display:none!important}
-html.restoring,html.restoring body{background:#050B16!important}
-html.restoring body::after{content:"Restoring your session6";position:fixed;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.7);font:500 15px Inter,system-ui,sans-serif;letter-spacing:.04em;z-index:2147483000;background:#050B16}
+html.restoring,html.restoring body{background:#D6EFF5!important}
+html.restoring body::after{content:"Restoring your session6";position:fixed;inset:0;display:grid;place-items:center;color:#1A5388;font:500 14px Inter,system-ui,sans-serif;letter-spacing:.04em;z-index:2147483000;background:#D6EFF5}
 </style>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
@@ -2444,67 +2444,380 @@ tailwind.config = {
   }
 };
 </script>
-<style type="text/tailwindcss">
-html:has(#view-app:not(.hidden)) { @apply bg-[#050B16] !important; }body.themed:has(#view-app:not(.hidden)) {
-  @apply isolate min-h-screen
-    [--ink:#EAF2FB] [--muted:#93A9C2] [--bg:#050B16] [--card:rgba(10,24,42,.72)] [--field:rgba(255,255,255,.08)]
-    [--line:rgba(255,255,255,.12)] [--primary:#7CC4F2] [--primary-h:#A5D8F7] [--focus:#FBBF24]
-    [--gold:#7CC4F2] [--gold-deep:#7CC4F2] [--gold-soft:rgba(124,196,242,.14)] [--tide:#1FB5C9]
-    [--pos:#5FDDA6] [--neg:#FF8AA0] [--d-panel:rgba(255,255,255,.06)] [--d-hair:rgba(255,255,255,.12)]
-    [--d-hair2:rgba(255,255,255,.2)] [--glass-fill:rgba(255,255,255,.06)] [--glass-edge:rgba(255,255,255,.12)]
-    [--glass-shadow:none] [--r-hero:32px] [--r-panel:24px] [--r-tile:18px] [--r-ctl:14px]
-    [--serif:Space_Grotesk,ui-sans-serif,system-ui,sans-serif] [--sans:Inter,ui-sans-serif,system-ui,sans-serif]
-    [--chrome:rgba(5,11,22,.72)] [--cpx:16px] md:[--cpx:24px] lg:[--cpx:32px] [--tb:64px]
-    [color-scheme:dark] [font-family:var(--sans)] [background:#050B16] [color:var(--ink)];
-}body.themed:has(#view-app:not(.hidden))::before {
-  @apply content-[''] fixed inset-[-10%] -z-10 pointer-events-none blur-[120px] max-md:blur-[80px] opacity-90
-    bg-[image:radial-gradient(45%_40%_at_12%_8%,#2A6AA6_0%,transparent_70%),radial-gradient(40%_35%_at_88%_14%,#1FB5C9_0%,transparent_70%),radial-gradient(45%_42%_at_72%_96%,#9F1239_0%,transparent_70%),radial-gradient(28%_28%_at_8%_92%,rgba(246,56,126,.45)_0%,transparent_70%)];
-}body.themed:has(#view-app:not(.hidden)) .app,
-body.themed:has(#view-app:not(.hidden)) .main,
-body.themed:has(#view-app:not(.hidden)) .content,
-body.themed:has(#view-app:not(.hidden)) .dash,
-body.themed:has(#view-app:not(.hidden)) .d-main,
-body.themed:has(#view-app:not(.hidden)) .d-side { @apply bg-transparent !important; }body.themed:has(#view-app:not(.hidden)) .pin { @apply sticky top-16 mt-[calc(var(--cpx)_*_-1)] pt-3 bg-transparent !important; }body.themed:has(#view-app:not(.hidden)) .pin::before { @apply top-0 bottom-[68px] md:bottom-[64px] bg-black/50 backdrop-blur-xl !important; }body.themed:has(#view-app:not(.hidden)) .pin::after { @apply content-[''] absolute -z-10 left-1/2 w-screen -ml-[50vw] top-[calc(100%_-_68px)] md:top-[calc(100%_-_64px)] bottom-0 bg-[#050B16]/90 backdrop-blur-2xl pointer-events-none; }body.themed:has(#view-app:not(.hidden)) .hub-hello h3 { @apply text-white drop-shadow-[0_2px_12px_rgba(0,0,0,.5)] !important; }body.themed:has(#view-app:not(.hidden)) .hub-clock b { @apply text-amber-300 text-xl md:text-2xl drop-shadow-[0_2px_10px_rgba(0,0,0,.5)] !important; }body.themed:has(#view-app:not(.hidden)) .hub-clock span { @apply text-white/80 text-[13px] !important; }body.themed:has(#view-app:not(.hidden)) .lg-txt b { @apply text-white text-[26px] md:text-[28px] font-extrabold tracking-tight leading-none [font-family:var(--serif)] !important; }body.themed:has(#view-app:not(.hidden)) .lg-txt i { @apply text-amber-300 text-[11px] font-semibold tracking-[.26em] not-italic !important; }body.themed:has(#view-app:not(.hidden)) .topbar .lg-mark { @apply w-11 h-11 !important; }body.themed:has(#view-app:not(.hidden)) .app { @apply md:grid-cols-[150px_minmax(0,1fr)] lg:grid-cols-[264px_minmax(0,1fr)] !important; }body.themed:has(#view-app:not(.hidden)) .content { @apply max-w-[1600px] mx-auto w-full min-w-0 overflow-x-clip p-4 pb-[calc(104px+env(safe-area-inset-bottom))] md:p-6 md:pb-12 lg:p-8 lg:pb-16 !important; }body.themed:has(#view-app:not(.hidden)) .topbar,
-body.themed:has(#view-app:not(.hidden)) .topbar.home { @apply sticky top-0 h-16 bg-black/50 backdrop-blur-xl border-b-0 shadow-none !important; }body.themed:has(#view-app:not(.hidden)) .topbar h2 { @apply text-lg md:text-2xl font-bold tracking-tight text-white [font-family:var(--serif)] !important; }body.themed:has(#view-app:not(.hidden)) .top-user { @apply text-white/90; }body.themed:has(#view-app:not(.hidden)) .icon-btn,
-body.themed:has(#view-app:not(.hidden)) .menu-btn { @apply bg-white/10 text-white border border-solid border-white/15 rounded-full backdrop-blur-xl transition-all duration-300 hover:bg-white/20 hover:scale-105 !important; }body.themed:has(#view-app:not(.hidden)) .avatar { @apply bg-gradient-to-br from-[#1FB5C9] to-[#2A6AA6] text-white shadow-[0_0_24px_rgba(31,181,201,.35)] !important; }body.themed:has(#view-app:not(.hidden)) .badge { @apply bg-[#F6387E] border-[#050B16] text-white !important; }body.themed:has(#view-app:not(.hidden)) .sidebar { @apply bg-black/40 backdrop-blur-2xl border-r border-solid border-white/10 text-white !important; }body.themed:has(#view-app:not(.hidden)) .sb-head,
-body.themed:has(#view-app:not(.hidden)) .sb-foot { @apply border-white/10 !important; }body.themed:has(#view-app:not(.hidden)) .nav-label { @apply text-white/40 text-[11px] font-semibold tracking-wide !important; }body.themed:has(#view-app:not(.hidden)) .nav button,
-body.themed:has(#view-app:not(.hidden)) .logout { @apply rounded-xl text-white/70 transition-all duration-300 hover:bg-white/10 hover:text-white !important; }body.themed:has(#view-app:not(.hidden)) .nav button[aria-current="page"] { @apply bg-gradient-to-r from-white/15 to-white/5 text-white shadow-[inset_0_0_0_1px_rgba(255,255,255,.12)] !important; }body.themed:has(#view-app:not(.hidden)) .nav button[aria-current="page"]::before { @apply bg-[#F6387E] shadow-[0_0_14px_#F6387E] !important; }body.themed:has(#view-app:not(.hidden)) .nav button[aria-current="page"] svg { @apply text-[#7CC4F2] !important; }body.themed:has(#view-app:not(.hidden)) .nav button,
-body.themed:has(#view-app:not(.hidden)) .logout { @apply md:max-lg:text-[12.5px] md:max-lg:gap-2 md:max-lg:justify-start md:max-lg:px-2.5 !important; }body.themed:has(#view-app:not(.hidden)) .sb-head .lg-txt,
-body.themed:has(#view-app:not(.hidden)) .nav-label { @apply md:max-lg:block !important; }body.themed:has(#view-app:not(.hidden)) .side-user > div:last-child { @apply md:max-lg:block !important; }body.themed:has(#view-app:not(.hidden)) .side-user { @apply md:max-lg:justify-start !important; }body.themed:has(#view-app:not(.hidden)) .side-user span { @apply text-white/50 !important; }body.themed:has(#view-app:not(.hidden)) .sidebar { @apply md:max-lg:w-[150px] lg:w-[264px] !important; }body.themed:has(#view-app:not(.hidden)) .sb-head { @apply md:max-lg:place-items-start md:max-lg:px-3 !important; }body.themed:has(#view-app:not(.hidden)) .sb-head .lg { @apply md:max-lg:gap-2 !important; }body.themed:has(#view-app:not(.hidden)) .sb-head .lg-txt i { @apply md:max-lg:tracking-wide md:max-lg:text-[9px] !important; }body.themed:has(#view-app:not(.hidden)) .sb-head .lg-txt b { @apply md:max-lg:text-xl !important; }body.themed:has(#view-app:not(.hidden)) .nav button { @apply min-w-0 !important; }body.themed:has(#view-app:not(.hidden)) .bottom-nav { @apply bg-black/60 backdrop-blur-xl border-t border-solid border-white/10 rounded-t-[24px] !important; }body.themed:has(#view-app:not(.hidden)) .bottom-nav button { @apply text-white/60 transition-all duration-300 !important; }body.themed:has(#view-app:not(.hidden)) .bottom-nav button[aria-current="page"],
-body.themed:has(#view-app:not(.hidden)) .bottom-nav button[aria-current="page"] svg { @apply text-white !important; }body.themed:has(#view-app:not(.hidden)) .bottom-nav button[aria-current="page"]::before { @apply bg-[#F6387E] shadow-[0_0_12px_#F6387E] !important; }body.themed:has(#view-app:not(.hidden)) .nav-scan .scan-orb { @apply bg-gradient-to-br from-[#1FB5C9] to-[#2A6AA6] text-white border-[#050B16] shadow-[0_10px_30px_-6px_rgba(31,181,201,.6)] !important; }body.themed:has(#view-app:not(.hidden)) .nav-scan .scan-orb svg,
-body.themed:has(#view-app:not(.hidden)) .bottom-nav button.nav-scan { @apply text-white !important; }body.themed:has(#view-app:not(.hidden)) .drawer { @apply w-[280px] max-w-[88vw] bg-none bg-[#060F1C]/85 backdrop-blur-2xl border-r border-solid border-white/10 shadow-[30px_0_80px_-20px_rgba(0,0,0,.7)] !important; }body.themed:has(#view-app:not(.hidden)) .drawer-scrim::before { @apply bg-none bg-black/50 !important; }body.themed:has(#view-app:not(.hidden)) .drawer-scrim.open { @apply backdrop-blur-sm !important; }body.themed:has(#view-app:not(.hidden)) .dr-head,
-body.themed:has(#view-app:not(.hidden)) .dr-foot { @apply border-white/10 !important; }body.themed:has(#view-app:not(.hidden)) .dr-who b { @apply text-white [font-family:var(--serif)] !important; }body.themed:has(#view-app:not(.hidden)) .dr-who span,
-body.themed:has(#view-app:not(.hidden)) .dr-last em { @apply text-white/50 !important; }body.themed:has(#view-app:not(.hidden)) .dr-label { @apply text-white/40 !important; }body.themed:has(#view-app:not(.hidden)) .dr-group button { @apply rounded-2xl text-white/80 transition-all duration-300 hover:bg-white/10 hover:text-white !important; }body.themed:has(#view-app:not(.hidden)) .dr-group button .ic { @apply bg-white/10 border border-solid border-white/10 text-[#7CC4F2] rounded-xl !important; }body.themed:has(#view-app:not(.hidden)) .dr-group button[aria-current="page"] { @apply bg-white/10 text-white !important; }body.themed:has(#view-app:not(.hidden)) .dr-group button[aria-current="page"]::before { @apply bg-[#F6387E] !important; }body.themed:has(#view-app:not(.hidden)) .dr-out { @apply rounded-full bg-white text-black font-semibold transition-all duration-300 hover:bg-amber-300 hover:scale-105 !important; }body.themed:has(#view-app:not(.hidden)) .dr-out svg { @apply text-black !important; }body.themed:has(#view-app:not(.hidden)) .dr-foot p,
-body.themed:has(#view-app:not(.hidden)) .dr-foot p svg { @apply text-white/45 !important; }body.themed:has(#view-app:not(.hidden)) .card,
-body.themed:has(#view-app:not(.hidden)) .opt-card,
-body.themed:has(#view-app:not(.hidden)) .acct-split,
-body.themed:has(#view-app:not(.hidden)) .dpanel,
-body.themed:has(#view-app:not(.hidden)) .scam-banner,
-body.themed:has(#view-app:not(.hidden)) .panel-pop {
-  @apply bg-white/[0.06] backdrop-blur-xl border border-solid border-white/10 rounded-[24px] shadow-[0_24px_60px_-28px_rgba(0,0,0,.7)] text-[#EAF2FB] transition-all duration-300 hover:border-white/20 hover:bg-white/[0.09] hover:shadow-[0_24px_70px_-24px_rgba(31,181,201,.35)] !important;
-}body.themed:has(#view-app:not(.hidden)) .scam-banner { @apply bg-[#1FB5C9]/10 border-[#1FB5C9]/30 !important; }body.themed:has(#view-app:not(.hidden)) .panel-pop { @apply bg-[#0A1626]/90 backdrop-blur-2xl rounded-[20px] !important; }body.themed:has(#view-app:not(.hidden)) dialog { @apply bg-[#0A1626]/90 backdrop-blur-2xl border border-solid border-white/15 rounded-[28px] shadow-2xl text-[#EAF2FB] !important; }body.themed:has(#view-app:not(.hidden)) dialog::backdrop { @apply bg-black/60 backdrop-blur-sm !important; }body.themed:has(#view-app:not(.hidden)) .tile.bal-card {
-  @apply bg-[image:linear-gradient(135deg,rgba(42,106,166,.88)_0%,rgba(16,63,110,.78)_48%,rgba(159,18,57,.6)_115%)] border border-solid border-white/20 rounded-[32px] backdrop-blur-2xl shadow-[0_30px_80px_-30px_rgba(31,181,201,.5)] animate-rise motion-reduce:animate-none !important;
-}body.themed:has(#view-app:not(.hidden)) .dock,
-body.themed:has(#view-app:not(.hidden)) .s-more .mf { @apply bg-white/[0.06] backdrop-blur-xl border border-solid border-white/10 rounded-[24px] shadow-[0_24px_60px_-28px_rgba(0,0,0,.7)] !important; }body.themed:has(#view-app:not(.hidden)) .dock button,
-body.themed:has(#view-app:not(.hidden)) .mf button { @apply text-white/90 transition-all duration-300 hover:-translate-y-0.5 !important; }body.themed:has(#view-app:not(.hidden)) .dk-ic,
-body.themed:has(#view-app:not(.hidden)) .dash .mf .ic,
-body.themed:has(#view-app:not(.hidden)) .mf .ic,
-body.themed:has(#view-app:not(.hidden)) .as-ic { @apply bg-none bg-white/10 border border-solid border-white/15 text-[#9BD3F5] rounded-2xl transition-all duration-300 !important; }body.themed:has(#view-app:not(.hidden)) .dock button:hover .dk-ic,
-body.themed:has(#view-app:not(.hidden)) .mf button:hover .ic { @apply bg-white text-black scale-110 shadow-[0_0_28px_rgba(255,255,255,.35)] !important; }body.themed:has(#view-app:not(.hidden)) .dock button:first-child .dk-ic { @apply bg-gradient-to-br from-[#1FB5C9] to-[#2A6AA6] text-white border-transparent !important; }body.themed:has(#view-app:not(.hidden)) .svc button { @apply bg-white/[0.06] border border-solid border-white/10 text-white rounded-2xl transition-all duration-300 hover:bg-white/[0.12] hover:scale-[1.02] !important; }body.themed:has(#view-app:not(.hidden)) .svc button .ic { @apply bg-transparent border-0 text-[#7CC4F2] !important; }body.themed:has(#view-app:not(.hidden)) .svc.pay button:first-child { @apply bg-white text-black hover:bg-amber-300 !important; }body.themed:has(#view-app:not(.hidden)) .svc.pay button:first-child .ic { @apply text-black !important; }body.themed:has(#view-app:not(.hidden)) .dock,
-body.themed:has(#view-app:not(.hidden)) .mf { @apply max-md:flex max-md:flex-nowrap max-md:overflow-x-auto max-md:snap-x max-md:snap-mandatory max-md:gap-3 max-md:px-3 !important; }body.themed:has(#view-app:not(.hidden)) .dock button,
-body.themed:has(#view-app:not(.hidden)) .mf button { @apply max-md:shrink-0 max-md:min-w-[76px] max-md:snap-start !important; }body.themed:has(#view-app:not(.hidden)) .seg { @apply max-w-full overflow-x-auto bg-white/5 border border-solid border-white/10 rounded-full backdrop-blur-xl !important; }body.themed:has(#view-app:not(.hidden)) .seg button { @apply rounded-full text-white/70 shrink-0 !important; }body.themed:has(#view-app:not(.hidden)) .seg button[aria-pressed="true"] { @apply bg-white text-black !important; }body.themed:has(#view-app:not(.hidden)) .hub-hello h3 { @apply text-2xl md:text-4xl lg:text-5xl font-bold tracking-tight text-white [font-family:var(--serif)] !important; }body.themed:has(#view-app:not(.hidden)) .page-head h3 { @apply text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight text-white [font-family:var(--serif)] !important; }body.themed:has(#view-app:not(.hidden)) .card-h h3 { @apply text-lg md:text-xl font-semibold text-white [font-family:var(--serif)] !important; }body.themed:has(#view-app:not(.hidden)) .section-t { @apply text-base md:text-lg font-semibold text-white/90 [font-family:var(--serif)] !important; }body.themed:has(#view-app:not(.hidden)) .section-t::after { @apply bg-gradient-to-r from-white/25 to-transparent !important; }body.themed:has(#view-app:not(.hidden)) .page-head p { @apply text-white/55 !important; }body.themed:has(#view-app:not(.hidden)) .lnk,
-body.themed:has(#view-app:not(.hidden)) .link,
-body.themed:has(#view-app:not(.hidden)) .card-h button.lnk { @apply text-[#7CC4F2] hover:text-[#F6387E] transition-colors duration-300 !important; }body.themed:has(#view-app:not(.hidden)) .btn { @apply rounded-full font-semibold transition-all duration-300 hover:scale-105 active:scale-95 !important; }body.themed:has(#view-app:not(.hidden)) .btn-gold { @apply bg-none bg-white text-black border-transparent shadow-[0_12px_32px_-12px_rgba(255,255,255,.4)] hover:bg-amber-300 !important; }body.themed:has(#view-app:not(.hidden)) .btn-line { @apply bg-white/5 text-white border border-solid border-white/25 hover:bg-white/15 !important; }body.themed:has(#view-app:not(.hidden)) .dlg-actions .btn { @apply w-full md:w-auto !important; }body.themed:has(#view-app:not(.hidden)) input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]),
-body.themed:has(#view-app:not(.hidden)) select,
-body.themed:has(#view-app:not(.hidden)) textarea {
-  @apply bg-white/10 text-white border border-solid border-white/20 backdrop-blur rounded-xl placeholder:text-white/40 transition-all duration-300 focus:border-amber-400 focus:bg-white/[0.14] focus:shadow-[0_0_0_4px_rgba(251,191,36,.18)] focus:outline-none !important;
-}body.themed:has(#view-app:not(.hidden)) select option { @apply bg-[#0A1626] text-white; }body.themed:has(#view-app:not(.hidden)) .control label,
-body.themed:has(#view-app:not(.hidden)) .field label { @apply text-white/60; }body.themed:has(#view-app:not(.hidden)) .li,
-body.themed:has(#view-app:not(.hidden)) .txns li,
-body.themed:has(#view-app:not(.hidden)) .acc-row { @apply border-white/10 !important; }body.themed:has(#view-app:not(.hidden)) .progress { @apply bg-white/10 rounded-full !important; }body.themed:has(#view-app:not(.hidden)) .progress i,
-body.themed:has(#view-app:not(.hidden)) .ar-bar i { @apply bg-gradient-to-r from-[#1FB5C9] to-[#7CC4F2] !important; }body.themed:has(#view-app:not(.hidden)) .toast { @apply bg-white text-black rounded-full font-semibold shadow-[0_20px_60px_-20px_rgba(0,0,0,.6)] !important; }body.themed:has(#view-app:not(.hidden)) a:focus-visible,
-body.themed:has(#view-app:not(.hidden)) button:focus-visible,
-body.themed:has(#view-app:not(.hidden)) [data-go]:focus-visible { @apply outline outline-2 outline-offset-2 outline-amber-400; }
+<style id="ace-dash-light">
+/* =====================================================================
+   ACE FINANCIAL — CUSTOMER DASHBOARD · light navy theme (matches login)
+   Palette: page #D6EFF5 · card #F2FAFD · field #E6F6FA · line #A9D5DF
+            navy #1A5388 / #124779 · ink #0B2F52 · muted #4A6B80
+   ===================================================================== */
+body.themed:has(#view-app:not(.hidden)){
+  --navy-950:#0B2F52;--navy-900:#124779;--navy-800:#1A5388;--navy-700:#2A6AA6;
+  --primary:#124779;--primary-h:#1A5388;--focus:#1A5388;
+  --gold:#1A5388;--gold-deep:#124779;--gold-soft:#DDF1F6;--tide:#2A6AA6;
+  --bg:#D6EFF5;--card:#F2FAFD;--ink:#0B2F52;--muted:#4A6B80;--line:#A9D5DF;--field:#E6F6FA;
+  --pos:#0F7A56;--neg:#B3261E;
+  --d-panel:#F2FAFD;--d-hair:#C3E2EA;--d-hair2:#A9D5DF;
+  --r-hero:14px;--r-panel:12px;--r-tile:10px;--r-ctl:9px;--tb:52px;--cpx:12px;--chrome:#1A5388;
+  --glass-fill:#F2FAFD;--glass-edge:#A9D5DF;--glass-shadow:none;
+  color-scheme:light;background:#D6EFF5;color:#0B2F52;font-size:13.5px;line-height:1.45;
+}
+html:has(#view-app:not(.hidden)){background:#D6EFF5}
+body.themed:has(#view-app:not(.hidden)) svg.i{width:18px;height:18px;stroke-width:1.75}
+body.themed:has(#view-app:not(.hidden)) :where(.tile,.card,.dock button,.svc button,.mf button,.opt-card,.acc-row){min-width:0}
+body.themed:has(#view-app:not(.hidden)) :where(h3,b,small,span,p){overflow-wrap:break-word}
+
+/* ---------- Header (same blue as the login form header) ---------- */
+body.themed:has(#view-app:not(.hidden)) .topbar,body.themed:has(#view-app:not(.hidden)) .topbar.home{height:52px;padding:0 16px;background:#1A5388!important;color:#fff!important;border-bottom:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;gap:10px}
+body.themed:has(#view-app:not(.hidden)) .topbar h2{font-size:16px;font-weight:600;color:#fff!important;letter-spacing:0}
+body.themed:has(#view-app:not(.hidden)) .topbar .lg,body.themed:has(#view-app:not(.hidden)) .topbar .lg-txt b{color:#fff!important}
+body.themed:has(#view-app:not(.hidden)) .topbar .lg{font-size:14px}
+body.themed:has(#view-app:not(.hidden)) .topbar .lg-txt i{color:#ADE9F1!important}
+body.themed:has(#view-app:not(.hidden)) .top-user,body.themed:has(#view-app:not(.hidden)) .top-user #top-name{color:#fff!important;font-size:12.5px}
+body.themed:has(#view-app:not(.hidden)) .topbar .icon-btn,body.themed:has(#view-app:not(.hidden)) .menu-btn,body.themed:has(#view-app:not(.hidden)) .back-btn{width:32px;height:32px;border-radius:9px;background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.28)!important;color:#fff!important;box-shadow:none!important;backdrop-filter:none!important}
+body.themed:has(#view-app:not(.hidden)) .topbar .icon-btn:hover{background:rgba(255,255,255,.24)!important;transform:none}
+body.themed:has(#view-app:not(.hidden)) .avatar{width:30px;height:30px;font-size:12px;background:#ADE9F1;color:#124779;box-shadow:none;border:0}
+body.themed:has(#view-app:not(.hidden)) .av-cam{width:16px;height:16px;background:#124779;border:1.5px solid #ADE9F1;color:#ADE9F1}
+body.themed:has(#view-app:not(.hidden)) .av-cam svg{width:9px;height:9px}
+body.themed:has(#view-app:not(.hidden)) .pin{top:52px;background:#D6EFF5!important;margin-top:-14px!important;padding-top:10px!important;padding-bottom:8px}
+body.themed:has(#view-app:not(.hidden)) .pin::before,body.themed:has(#view-app:not(.hidden)) .pin::after{display:none!important}
+
+/* ---------- Sidebar ---------- */
+body.themed:has(#view-app:not(.hidden)) .sidebar{background:#124779;color:#fff;border-right:0}
+body.themed:has(#view-app:not(.hidden)) .sb-head{padding:14px 16px}
+body.themed:has(#view-app:not(.hidden)) .sb-head .lg{font-size:17px;color:#fff}
+body.themed:has(#view-app:not(.hidden)) .nav-scroll{padding:6px 10px}
+body.themed:has(#view-app:not(.hidden)) .nav-label{font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:none;color:#8FB7D8;padding:6px 10px 3px}
+body.themed:has(#view-app:not(.hidden)) .nav button,body.themed:has(#view-app:not(.hidden)) .logout{font-size:13px;gap:10px;padding:7px 10px;border-radius:8px;color:#CFE6F3;background:transparent;box-shadow:none;transform:none}
+body.themed:has(#view-app:not(.hidden)) .nav button svg{width:17px;height:17px;color:#8FB7D8}
+body.themed:has(#view-app:not(.hidden)) .nav button:hover,body.themed:has(#view-app:not(.hidden)) .logout:hover{background:rgba(255,255,255,.1);color:#fff;transform:none}
+body.themed:has(#view-app:not(.hidden)) .nav button[aria-current="page"]{background:rgba(255,255,255,.16);color:#fff;box-shadow:none}
+body.themed:has(#view-app:not(.hidden)) .nav button[aria-current="page"] svg{color:#ADE9F1}
+body.themed:has(#view-app:not(.hidden)) .nav button[aria-current="page"]::before{background:#ADE9F1;left:-10px;top:7px;bottom:7px}
+body.themed:has(#view-app:not(.hidden)) .sb-foot{border-top:1px solid rgba(255,255,255,.14);padding:10px 12px}
+body.themed:has(#view-app:not(.hidden)) .side-user b{font-size:13px;color:#fff}
+body.themed:has(#view-app:not(.hidden)) .side-user span{font-size:11.5px;color:#8FB7D8}
+body.themed:has(#view-app:not(.hidden)) .logout{border:1px solid rgba(255,255,255,.22)}
+
+/* ---------- Layout density ---------- */
+body.themed:has(#view-app:not(.hidden)) .content{padding:16px var(--cpx) 40px;max-width:1180px}
+body.themed:has(#view-app:not(.hidden)) .page-head h3{font-size:18px}
+body.themed:has(#view-app:not(.hidden)) .page-head p,body.themed:has(#view-app:not(.hidden)) .sub,body.themed:has(#view-app:not(.hidden)) .hint,body.themed:has(#view-app:not(.hidden)) small{font-size:12px}
+body.themed:has(#view-app:not(.hidden)) .card-h{margin-bottom:8px}
+body.themed:has(#view-app:not(.hidden)) .card-h h3{font-size:14.5px}
+body.themed:has(#view-app:not(.hidden)) .card-h button.lnk,body.themed:has(#view-app:not(.hidden)) .lnk,body.themed:has(#view-app:not(.hidden)) .link{font-size:12.5px;color:#1A5388}
+body.themed:has(#view-app:not(.hidden)) .hub-hello{margin-bottom:8px}
+body.themed:has(#view-app:not(.hidden)) .hub-hello h3{font-size:17px;font-weight:600;line-height:1.25}
+body.themed:has(#view-app:not(.hidden)) .hub-last{font-size:11.5px;margin-bottom:6px;color:#4A6B80}
+body.themed:has(#view-app:not(.hidden)) .hub-clock b{font-size:15px;color:#1A5388}
+body.themed:has(#view-app:not(.hidden)) .hub-clock span{font-size:11.5px}
+body.themed:has(#view-app:not(.hidden)) .section-t{margin-top:12px}
+body.themed:has(#view-app:not(.hidden)) .tiles{gap:10px}
+
+/* ---------- Surfaces ---------- */
+body.themed:has(#view-app:not(.hidden)) .card,body.themed:has(#view-app:not(.hidden)) .tile,body.themed:has(#view-app:not(.hidden)) .opt-card,body.themed:has(#view-app:not(.hidden)) .scam-banner,body.themed:has(#view-app:not(.hidden)) .dpanel,body.themed:has(#view-app:not(.hidden)) .acct-split,body.themed:has(#view-app:not(.hidden)) .panel-pop,body.themed:has(#view-app:not(.hidden)) .dock,body.themed:has(#view-app:not(.hidden)) .fl-card{
+  background:#F2FAFD!important;background-image:none!important;color:#0B2F52;
+  border:1px solid #A9D5DF!important;border-radius:12px!important;
+  box-shadow:0 1px 2px rgba(15,38,56,.06),0 6px 16px rgba(15,38,56,.05)!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+body.themed:has(#view-app:not(.hidden)) .card:hover,body.themed:has(#view-app:not(.hidden)) .tile:hover,body.themed:has(#view-app:not(.hidden)) .opt-card:hover{background:#F2FAFD!important;border-color:#8FC6D3!important;transform:none}
+body.themed:has(#view-app:not(.hidden)) .card{padding:14px 16px}
+body.themed:has(#view-app:not(.hidden)) .tile{padding:12px 14px}
+body.themed:has(#view-app:not(.hidden)) .tile .tl,body.themed:has(#view-app:not(.hidden)) .tile .tm{font-size:12px}
+body.themed:has(#view-app:not(.hidden)) .tile .tv{font-size:19px}
+body.themed:has(#view-app:not(.hidden)) .scam-banner,body.themed:has(#view-app:not(.hidden)) .opt-card{padding:10px 12px;gap:10px;margin-top:10px}
+body.themed:has(#view-app:not(.hidden)) .scam-banner .ic,body.themed:has(#view-app:not(.hidden)) .opt-card .ic{width:34px;height:34px;border-radius:9px;background:#124779;color:#fff}
+body.themed:has(#view-app:not(.hidden)) .scam-banner{background:#E6F6FA!important}
+body.themed:has(#view-app:not(.hidden)) .dock{padding:12px 6px;gap:12px 2px}
+body.themed:has(#view-app:not(.hidden)) .dock{border:1px solid #A9D5DF!important}
+
+/* ---------- Balance card ---------- */
+body.themed:has(#view-app:not(.hidden)) .tile.bal-card{padding:0!important;background:linear-gradient(135deg,#1A5388 0%,#124779 100%)!important;border:0!important;border-radius:14px!important;color:#fff;box-shadow:0 6px 18px rgba(18,71,121,.28)!important}
+body.themed:has(#view-app:not(.hidden)) .bal-top{padding:14px 16px 14px}
+body.themed:has(#view-app:not(.hidden)) .bal-top::before{opacity:.5}
+body.themed:has(#view-app:not(.hidden)) .bal-card .bal-label,body.themed:has(#view-app:not(.hidden)) .bal-card .bal-amt,body.themed:has(#view-app:not(.hidden)) .bal-card .bal-top,body.themed:has(#view-app:not(.hidden)) .bal-card .bal-top *{color:#fff;text-shadow:none}
+body.themed:has(#view-app:not(.hidden)) .bal-label{margin-top:8px;font-size:12px;font-weight:500;color:#D6EFF5}
+body.themed:has(#view-app:not(.hidden)) .bal-card .bal-label{color:#D6EFF5}
+body.themed:has(#view-app:not(.hidden)) .bal-amt{font-size:28px;font-weight:700;line-height:1.15}
+body.themed:has(#view-app:not(.hidden)) .bal-chips{gap:6px}
+body.themed:has(#view-app:not(.hidden)) .acc-chip{height:26px;padding:0 12px;font-size:12px;border-radius:99px;background:rgba(255,255,255,.14)!important;color:#fff!important;border:1px solid rgba(255,255,255,.45)!important;box-shadow:none!important;backdrop-filter:none!important}
+body.themed:has(#view-app:not(.hidden)) .acc-chip[aria-pressed="true"],body.themed:has(#view-app:not(.hidden)) .acc-chip.on{background:#ADE9F1!important;color:#124779!important;border-color:#ADE9F1!important}
+body.themed:has(#view-app:not(.hidden)) .hide-btn{height:28px;padding:0 11px;gap:6px;font-size:12px;border-radius:99px;background:rgba(255,255,255,.16)!important;border:1px solid rgba(255,255,255,.45)!important;color:#fff!important;box-shadow:none!important;backdrop-filter:none!important}
+body.themed:has(#view-app:not(.hidden)) .hide-btn svg{width:15px;height:15px}
+body.themed:has(#view-app:not(.hidden)) .bal-card .slit{background:#0F3F6B;padding:6px;gap:6px}
+body.themed:has(#view-app:not(.hidden)) .slit button,body.themed:has(#view-app:not(.hidden)) .bal-card .slit button{min-height:36px;font-size:12.5px;gap:7px;border-radius:9px;padding:4px 6px;background:transparent!important;color:#fff!important;border:1px solid transparent!important;box-shadow:none!important}
+body.themed:has(#view-app:not(.hidden)) .slit button svg{width:17px;height:17px}
+body.themed:has(#view-app:not(.hidden)) .slit button[aria-pressed="true"],body.themed:has(#view-app:not(.hidden)) .bal-card .slit button[aria-pressed="true"]{background:#ADE9F1!important;color:#124779!important;font-weight:600}
+
+/* ---------- Service / quick-action buttons ---------- */
+body.themed:has(#view-app:not(.hidden)) .svc{gap:8px}
+body.themed:has(#view-app:not(.hidden)) .svc button,body.themed:has(#view-app:not(.hidden)) .svc.pay button{min-height:70px;padding:10px 4px 8px;gap:6px;border-radius:10px!important;font-size:11.5px;line-height:1.2;font-weight:500;
+  background:#F2FAFD!important;background-image:none!important;border:1px solid #A9D5DF!important;color:#0B2F52!important;box-shadow:none!important;backdrop-filter:none!important}
+body.themed:has(#view-app:not(.hidden)) .svc button:hover{border-color:#1A5388!important;background:#E6F6FA!important}
+body.themed:has(#view-app:not(.hidden)) .svc .ic,body.themed:has(#view-app:not(.hidden)) .svc button .ic,body.themed:has(#view-app:not(.hidden)) .svc.pay button .ic{width:30px;height:30px;border-radius:9px;background:#DDF1F6!important;border:1px solid #B9DFE8!important;color:#1A5388!important;box-shadow:none!important}
+body.themed:has(#view-app:not(.hidden)) .svc .ic svg{width:16px;height:16px}
+body.themed:has(#view-app:not(.hidden)) .svc.pay button:first-child,body.themed:has(#view-app:not(.hidden)) .svc.pay button:first-child .ic{background:#124779!important;border-color:#124779!important;color:#fff!important}
+body.themed:has(#view-app:not(.hidden)) .svc.pay button:first-child .ic{background:rgba(255,255,255,.16)!important;border-color:rgba(255,255,255,.3)!important}
+body.themed:has(#view-app:not(.hidden)) .mf{gap:12px 4px}
+body.themed:has(#view-app:not(.hidden)) .mf button{font-size:11.5px;gap:5px;color:#0B2F52}
+body.themed:has(#view-app:not(.hidden)) .mf .ic,body.themed:has(#view-app:not(.hidden)) .mf button .ic{width:40px!important;height:40px!important;border-radius:12px!important;background:#DDF1F6!important;background-image:none!important;border:1px solid #B9DFE8!important;color:#1A5388!important;box-shadow:none!important;backdrop-filter:none!important}
+body.themed:has(#view-app:not(.hidden)) .mf .ic svg{width:18px;height:18px}
+body.themed:has(#view-app:not(.hidden)) .mf button:hover .ic{background:#CFEAF1!important;border-color:#1A5388!important;transform:none}
+body.themed:has(#view-app:not(.hidden)) .mf.pay button:first-child .ic{background:#124779!important;border-color:#124779!important;color:#fff!important}
+body.themed:has(#view-app:not(.hidden)) .dock button{font-size:11px;line-height:1.2;gap:5px;color:#0B2F52}
+body.themed:has(#view-app:not(.hidden)) .dk-ic,body.themed:has(#view-app:not(.hidden)) .dock button .dk-ic{width:38px!important;height:38px!important;border-radius:11px!important;background:#DDF1F6!important;background-image:none!important;border:1px solid #B9DFE8!important;color:#1A5388!important;box-shadow:none!important}
+body.themed:has(#view-app:not(.hidden)) .dk-ic svg{width:18px;height:18px}
+body.themed:has(#view-app:not(.hidden)) .dock button:hover .dk-ic{background:#CFEAF1!important;transform:none;box-shadow:none!important}
+body.themed:has(#view-app:not(.hidden)) .dock button:first-child .dk-ic{background:#124779!important;border-color:#124779!important;color:#fff!important}
+body.themed:has(#view-app:not(.hidden)) .as-ic{width:30px;height:30px;border-radius:9px;background:#DDF1F6;border:1px solid #B9DFE8;color:#1A5388}
+body.themed:has(#view-app:not(.hidden)) .as-ic svg{width:16px;height:16px}
+body.themed:has(#view-app:not(.hidden)) .as-ic.lg{width:38px;height:38px}
+body.themed:has(#view-app:not(.hidden)) .acc-row{padding:11px 14px;row-gap:8px;column-gap:10px;border-color:#C3E2EA}
+body.themed:has(#view-app:not(.hidden)) .progress,body.themed:has(#view-app:not(.hidden)) .ar-bar{background:#CDE9EE;border-radius:99px}
+body.themed:has(#view-app:not(.hidden)) .progress i,body.themed:has(#view-app:not(.hidden)) .ar-bar i{background:#1A5388}
+
+/* ---------- Buttons ---------- */
+body.themed:has(#view-app:not(.hidden)) .btn{height:38px;padding:0 16px;font-size:13.5px;font-weight:600;border-radius:9px!important;transform:none}
+body.themed:has(#view-app:not(.hidden)) .btn:hover,body.themed:has(#view-app:not(.hidden)) .btn:active{transform:none}
+body.themed:has(#view-app:not(.hidden)) .btn-sm{height:30px;padding:0 12px;font-size:12.5px}
+body.themed:has(#view-app:not(.hidden)) .btn-gold,body.themed:has(#view-app:not(.hidden)) .btn-navy{background:#124779!important;background-image:none!important;color:#fff!important;border:0!important;box-shadow:none!important}
+body.themed:has(#view-app:not(.hidden)) .btn-gold:hover,body.themed:has(#view-app:not(.hidden)) .btn-navy:hover{background:#1A5388!important}
+body.themed:has(#view-app:not(.hidden)) .btn-line{background:transparent!important;background-image:none!important;border:1.5px solid #9FD0DA!important;color:#124779!important;box-shadow:none!important;backdrop-filter:none!important}
+body.themed:has(#view-app:not(.hidden)) .btn-line:hover{background:#E6F6FA!important;border-color:#1A5388!important}
+body.themed:has(#view-app:not(.hidden)) .btn svg{width:16px;height:16px}
+body.themed:has(#view-app:not(.hidden)) .seg{background:#E6F6FA!important;border:1px solid #A9D5DF!important;border-radius:10px!important;padding:3px;backdrop-filter:none!important}
+body.themed:has(#view-app:not(.hidden)) .seg button{padding:6px 12px;font-size:12.5px;border-radius:8px!important;color:#4A6B80!important;background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important}
+body.themed:has(#view-app:not(.hidden)) .seg button[aria-pressed="true"]{background:#124779!important;color:#fff!important}
+body.themed:has(#view-app:not(.hidden)) .toast{background:#0B2F52!important;color:#fff!important;border-radius:10px!important;font-size:13px;border-left:4px solid #ADE9F1}
+
+/* ---------- Forms ---------- */
+body.themed:has(#view-app:not(.hidden)) .field label,body.themed:has(#view-app:not(.hidden)) .control label{font-size:12.5px;font-weight:500;color:#0B2F52}
+body.themed:has(#view-app:not(.hidden)) .control input,body.themed:has(#view-app:not(.hidden)) .control select,body.themed:has(#view-app:not(.hidden)) select,body.themed:has(#view-app:not(.hidden)) textarea,body.themed:has(#view-app:not(.hidden)) .field input{height:40px;padding:0 12px;font-size:14px;background:#E6F6FA!important;color:#0B2F52!important;border:1.5px solid #9FD0DA!important;border-radius:8px!important;backdrop-filter:none!important;box-shadow:none}
+body.themed:has(#view-app:not(.hidden)) textarea{height:auto;padding:10px 12px}
+body.themed:has(#view-app:not(.hidden)) .control input:focus,body.themed:has(#view-app:not(.hidden)) .control select:focus,body.themed:has(#view-app:not(.hidden)) select:focus,body.themed:has(#view-app:not(.hidden)) textarea:focus{border-color:#1A5388!important;box-shadow:0 0 0 3px rgba(26,83,136,.15)!important;outline:0;background:#E6F6FA!important}
+body.themed:has(#view-app:not(.hidden)) ::placeholder{color:#7C98AB}
+body.themed:has(#view-app:not(.hidden)) select option{background:#F2FAFD;color:#0B2F52}
+body.themed:has(#view-app:not(.hidden)) .field{margin-bottom:12px}
+body.themed:has(#view-app:not(.hidden)) .toolbar .control input,body.themed:has(#view-app:not(.hidden)) .toolbar .control select{height:36px;font-size:13px}
+
+/* ---------- Bottom nav (phones) ---------- */
+body.themed:has(#view-app:not(.hidden)) .bottom-nav{background:#F2FAFD!important;border-top:1px solid #A9D5DF!important;padding:6px 4px calc(6px + env(safe-area-inset-bottom));color:#4A6B80;box-shadow:0 -4px 14px rgba(15,38,56,.06)}
+body.themed:has(#view-app:not(.hidden)) .bottom-nav button,body.themed:has(#view-app:not(.hidden)) .bottom-nav button:not(.nav-scan){font-size:10.5px;gap:2px;padding:4px 0;color:#4A6B80!important;background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;border-radius:10px}
+body.themed:has(#view-app:not(.hidden)) .bottom-nav button svg{width:19px;height:19px}
+body.themed:has(#view-app:not(.hidden)) .bottom-nav button[aria-current="page"],body.themed:has(#view-app:not(.hidden)) .bottom-nav button[aria-current="page"] svg{color:#124779!important;font-weight:600}
+body.themed:has(#view-app:not(.hidden)) .bottom-nav button[aria-current="page"]::before{background:#1A5388!important;box-shadow:none!important;height:3px;top:-6px;width:28px}
+body.themed:has(#view-app:not(.hidden)) .nav-scan .scan-orb{width:50px;height:50px;margin-top:-24px;background:#124779!important;background-image:none!important;color:#fff!important;border:5px solid #F2FAFD!important;box-shadow:0 4px 12px rgba(18,71,121,.35)!important}
+body.themed:has(#view-app:not(.hidden)) .nav-scan .scan-orb svg{width:22px;height:22px;color:#fff!important}
+body.themed:has(#view-app:not(.hidden)) .bottom-nav button.nav-scan{color:#124779!important;padding-top:0!important}
+
+/* ---------- Slide-in menu ---------- */
+body.themed:has(#view-app:not(.hidden)) .drawer{width:min(290px,84vw);background:#F2FAFD!important;background-image:none!important;color:#0B2F52;border-right:1px solid #A9D5DF;box-shadow:12px 0 36px rgba(11,47,82,.25)!important;backdrop-filter:none!important}
+body.themed:has(#view-app:not(.hidden)) .drawer-scrim{background:rgba(11,47,82,.45)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+body.themed:has(#view-app:not(.hidden)) .drawer-scrim::before{display:none}
+body.themed:has(#view-app:not(.hidden)) .dr-head{padding:14px 14px 12px 16px;background:#1A5388;border-bottom:0;gap:10px}
+body.themed:has(#view-app:not(.hidden)) .dr-head .avatar{width:40px;height:40px;font-size:14px;box-shadow:none}
+body.themed:has(#view-app:not(.hidden)) .dr-who b{font-size:14.5px;color:#fff}
+body.themed:has(#view-app:not(.hidden)) .dr-who span,body.themed:has(#view-app:not(.hidden)) .dr-who .dr-last,body.themed:has(#view-app:not(.hidden)) .dr-last em{font-size:11.5px;color:#CFE6F3}
+body.themed:has(#view-app:not(.hidden)) .dr-close{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.28)!important;color:#fff!important}
+body.themed:has(#view-app:not(.hidden)) .dr-scroll{padding:8px 10px}
+body.themed:has(#view-app:not(.hidden)) .dr-label{font-size:10.5px;letter-spacing:.06em;text-transform:none;color:#4A6B80;padding:4px 10px}
+body.themed:has(#view-app:not(.hidden)) .dr-group+.dr-group{margin-top:8px}
+body.themed:has(#view-app:not(.hidden)) .dr-group button{gap:10px;padding:6px 10px;font-size:13.5px;border-radius:9px;color:#0B2F52;background:transparent;transform:none}
+body.themed:has(#view-app:not(.hidden)) .dr-group button .ic{width:30px;height:30px;border-radius:9px;background:#DDF1F6;border:1px solid #B9DFE8;color:#1A5388}
+body.themed:has(#view-app:not(.hidden)) .dr-group button .ic svg{width:16px;height:16px}
+body.themed:has(#view-app:not(.hidden)) .dr-group button:hover{background:#E6F6FA;color:#0B2F52}
+body.themed:has(#view-app:not(.hidden)) .dr-group button[aria-current="page"]{background:#DDF1F6;color:#124779;font-weight:600}
+body.themed:has(#view-app:not(.hidden)) .dr-group button[aria-current="page"]::before{background:#1A5388;left:-10px}
+body.themed:has(#view-app:not(.hidden)) .dr-foot{padding:10px 14px calc(12px + env(safe-area-inset-bottom));border-top:1px solid #C3E2EA}
+body.themed:has(#view-app:not(.hidden)) .dr-out{height:38px;background:#124779!important;border:0!important;color:#fff!important;font-size:13.5px;border-radius:9px}
+body.themed:has(#view-app:not(.hidden)) .dr-out svg{color:#fff}
+body.themed:has(#view-app:not(.hidden)) .dr-foot p,body.themed:has(#view-app:not(.hidden)) .dr-foot p svg{color:#4A6B80;font-size:11.5px}
+
+/* ---------- Dialogs ---------- */
+body.themed:has(#view-app:not(.hidden)) dialog{background:#F2FAFD!important;background-image:none!important;color:#0B2F52!important;border:1px solid #A9D5DF!important;border-radius:14px!important;box-shadow:0 24px 60px rgba(11,47,82,.35)!important;backdrop-filter:none!important}
+body.themed:has(#view-app:not(.hidden)) dialog::backdrop{background:rgba(11,47,82,.5)}
+body.themed:has(#view-app:not(.hidden)) dialog h3{font-size:16px}
+
+/* ---------- Full-screen payment flow ---------- */
+body.themed:has(#view-app:not(.hidden)) .flow{background:#D6EFF5!important;color:#0B2F52}
+body.themed:has(#view-app:not(.hidden)) .fl-head{background:#1A5388!important;border-bottom:0!important;min-height:52px;padding:10px 14px}
+body.themed:has(#view-app:not(.hidden)) .fl-head h2{font-size:16px;color:#fff}
+body.themed:has(#view-app:not(.hidden)) .fl-body{padding:14px 14px calc(24px + env(safe-area-inset-bottom))}
+body.themed:has(#view-app:not(.hidden)) .fl-sub{color:#4A6B80;font-size:13px}
+body.themed:has(#view-app:not(.hidden)) .fl-card .rows div{padding:10px 0;border-bottom:1px solid #C3E2EA!important;font-size:13.5px}
+body.themed:has(#view-app:not(.hidden)) .fl-card .rows div span:first-child{color:#4A6B80}
+body.themed:has(#view-app:not(.hidden)) .fl-card .rows div span:last-child{color:#0B2F52}
+body.themed:has(#view-app:not(.hidden)) .fl-scam{background:#E6F6FA!important;border:1px solid #9FD0DA!important;color:#0B2F52;font-size:12.5px;padding:10px 12px;border-radius:10px}
+body.themed:has(#view-app:not(.hidden)) .fl-scam b{color:#124779}
+body.themed:has(#view-app:not(.hidden)) .fl-scam input{accent-color:#124779}
+body.themed:has(#view-app:not(.hidden)) .fl-acts .btn{height:44px;border-radius:10px!important;font-size:14.5px}
+body.themed:has(#view-app:not(.hidden)) .fl-acts .btn-line,body.themed:has(#view-app:not(.hidden)) .fl-dock .btn-line{color:#124779!important}
+body.themed:has(#view-app:not(.hidden)) .fl-dock{background:linear-gradient(180deg,rgba(214,239,245,0),#D6EFF5 24%)!important;border-top:0!important;padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+body.themed:has(#view-app:not(.hidden)) .fl-dock .btn{height:44px}
+body.themed:has(#view-app:not(.hidden)) .fl-dock .doc-png{color:#124779}
+body.themed:has(#view-app:not(.hidden)) .fl-proc h3{color:#0B2F52;font-size:20px}
+body.themed:has(#view-app:not(.hidden)) .pr-msg,body.themed:has(#view-app:not(.hidden)) .flow .doc-load{color:#4A6B80;font-size:13.5px}
+body.themed:has(#view-app:not(.hidden)) .pr-note{color:#4A6B80}
+body.themed:has(#view-app:not(.hidden)) .pr-note svg{color:#1A5388}
+body.themed:has(#view-app:not(.hidden)) .pr-ring{border-color:rgba(26,83,136,.18)}
+body.themed:has(#view-app:not(.hidden)) .pr-a{border-top-color:#1A5388;border-right-color:#1A5388;filter:none}
+body.themed:has(#view-app:not(.hidden)) .pr-b{border-bottom-color:rgba(26,83,136,.5);border-left-color:rgba(26,83,136,.5)}
+body.themed:has(#view-app:not(.hidden)) .pr-bar{background:#BEE0E8}
+body.themed:has(#view-app:not(.hidden)) .pr-bar i{background:linear-gradient(90deg,#1A5388,#2A6AA6)}
+body.themed:has(#view-app:not(.hidden)) .pr-orb{width:130px;height:130px}
+body.themed:has(#view-app:not(.hidden)) .pr-orb .lg-mark{width:60px;height:60px;filter:none}
+body.themed:has(#view-app:not(.hidden)) .fl-doc .doc-view{box-shadow:0 10px 28px rgba(11,47,82,.25)}
+body.themed:has(#view-app:not(.hidden)) .fl-sum b{font-size:14px}
+body.themed:has(#view-app:not(.hidden)) .fl-note{border-left-color:#1A5388}
+body.themed:has(#view-app:not(.hidden)) .fl-trend .sp-line{stroke:#1A5388}
+body.themed:has(#view-app:not(.hidden)) .fl-trend .sp-area{fill:rgba(26,83,136,.12)}
+
+/* ---------- Table / list rows ---------- */
+body.themed:has(#view-app:not(.hidden)) .li,body.themed:has(#view-app:not(.hidden)) .txns li,body.themed:has(#view-app:not(.hidden)) .rows div,body.themed:has(#view-app:not(.hidden)) .kv-list div{border-color:#C3E2EA!important}
+body.themed:has(#view-app:not(.hidden)) .li{padding:9px 0}
+body.themed:has(#view-app:not(.hidden)) .t-head{font-size:11.5px;color:#4A6B80}
+body.themed:has(#view-app:not(.hidden)) .t-row{padding:9px 6px}
+body.themed:has(#view-app:not(.hidden)) .tag.ok{background:#DDF1F6;color:#0F7A56}
+body.themed:has(#view-app:not(.hidden)) .bankcard{max-width:340px;border-radius:14px;padding:18px 20px}
+
+/* ---------- Tablet & laptop sizing ---------- */
+@media (min-width:700px){
+  body.themed:has(#view-app:not(.hidden)){--cpx:20px}
+  body.themed:has(#view-app:not(.hidden)) .bal-amt{font-size:34px}
+  body.themed:has(#view-app:not(.hidden)) .bal-top{padding:16px 20px 16px}
+  body.themed:has(#view-app:not(.hidden)) .topbar,body.themed:has(#view-app:not(.hidden)) .topbar.home{padding:0 22px}
+  body.themed:has(#view-app:not(.hidden)) .slit button{min-height:38px;font-size:13px;border-radius:9px}
+  body.themed:has(#view-app:not(.hidden)) .svc.pay{grid-template-columns:repeat(8,minmax(0,1fr))}
+  body.themed:has(#view-app:not(.hidden)) .svc.pay button{min-height:74px;font-size:11.5px}
+  body.themed:has(#view-app:not(.hidden)) .dock{grid-template-columns:repeat(8,minmax(0,1fr));padding:14px 8px;gap:14px 4px}
+  body.themed:has(#view-app:not(.hidden)) .dk-ic{width:40px!important;height:40px!important}
+  body.themed:has(#view-app:not(.hidden)) .dash .mf{grid-template-columns:repeat(8,minmax(0,1fr))}
+}
+@media (min-width:700px) and (max-width:1099px){
+  body.themed:has(#view-app:not(.hidden)) .app{grid-template-columns:64px minmax(0,1fr)}
+  body.themed:has(#view-app:not(.hidden)) .sidebar{width:64px}
+  body.themed:has(#view-app:not(.hidden)) .content{padding:16px var(--cpx) 36px}
+  body.themed:has(#view-app:not(.hidden)) .bal-amt{font-size:36px}
+  body.themed:has(#view-app:not(.hidden)) .bal-top{grid-template-columns:minmax(0,1fr) 200px;padding:18px 22px 16px}
+  body.themed:has(#view-app:not(.hidden)) .nav button svg,body.themed:has(#view-app:not(.hidden)) .logout svg{width:20px;height:20px}
+}
+@media (min-width:1100px){
+  body.themed:has(#view-app:not(.hidden)){--cpx:28px}
+  body.themed:has(#view-app:not(.hidden)) .app{grid-template-columns:224px minmax(0,1fr)}
+  body.themed:has(#view-app:not(.hidden)) .topbar{padding:0 28px}
+  body.themed:has(#view-app:not(.hidden)) .content{padding:18px var(--cpx) 44px;max-width:1240px}
+  body.themed:has(#view-app:not(.hidden)) .dash{grid-template-columns:minmax(0,1.6fr) minmax(300px,1fr);gap:0 22px}
+  body.themed:has(#view-app:not(.hidden)) .bal-amt{font-size:38px}
+}
+@media (max-width:699px){
+  body.themed:has(#view-app:not(.hidden)) .content{padding:12px var(--cpx) calc(84px + env(safe-area-inset-bottom))}
+  body.themed:has(#view-app:not(.hidden)) .topbar,body.themed:has(#view-app:not(.hidden)) .topbar.home{height:48px;padding:0 12px}
+  body.themed:has(#view-app:not(.hidden)) .pin{top:48px;margin-top:-12px!important;padding-top:8px!important;padding-bottom:6px}
+  body.themed:has(#view-app:not(.hidden)) .hub-hello h3{font-size:16px}
+  body.themed:has(#view-app:not(.hidden)) .bal-amt{font-size:clamp(24px,7.6vw,30px)}
+  body.themed:has(#view-app:not(.hidden)) .bal-top{padding:12px 14px}
+  body.themed:has(#view-app:not(.hidden)) .svc,body.themed:has(#view-app:not(.hidden)) .svc.pay{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+  body.themed:has(#view-app:not(.hidden)) .svc button,body.themed:has(#view-app:not(.hidden)) .svc.pay button{min-height:64px;padding:8px 2px 6px;font-size:10.5px}
+  body.themed:has(#view-app:not(.hidden)) .svc .ic{width:28px;height:28px}
+  body.themed:has(#view-app:not(.hidden)) .mf{grid-template-columns:repeat(4,minmax(0,1fr))}
+  body.themed:has(#view-app:not(.hidden)) .dock{padding:12px 4px;gap:12px 2px;grid-template-columns:repeat(4,minmax(0,1fr))}
+  body.themed:has(#view-app:not(.hidden)) .dock button{font-size:10.5px}
+  body.themed:has(#view-app:not(.hidden)) .dk-ic{width:36px!important;height:36px!important}
+  body.themed:has(#view-app:not(.hidden)) .tiles{grid-template-columns:1fr 1fr;gap:8px}
+  body.themed:has(#view-app:not(.hidden)) .tile .tv{font-size:17px}
+  body.themed:has(#view-app:not(.hidden)) .tile-main .tv{font-size:21px}
+  body.themed:has(#view-app:not(.hidden)) .card{padding:12px 13px}
+}
+@media (max-width:380px){
+  body.themed:has(#view-app:not(.hidden)) .svc button,body.themed:has(#view-app:not(.hidden)) .svc.pay button{font-size:10px}
+  body.themed:has(#view-app:not(.hidden)) .bal-amt{font-size:24px}
+}
+@media (prefers-reduced-motion:reduce){body.themed:has(#view-app:not(.hidden)) *{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+@media (min-width:700px){body.themed:has(#view-app:not(.hidden)) .topbar .top-brand{display:none!important}body.themed:has(#view-app:not(.hidden)) .topbar .top-center h2{display:block!important}}
+
+/* =====================================================================
+   FIT-EVERYWHERE FIXES + TOUCH FEEL (sky blue / royal blue)
+   ===================================================================== */
+body.themed:has(#view-app:not(.hidden)) :where(.page-head){flex-wrap:wrap;gap:8px 12px;align-items:center}
+body.themed:has(#view-app:not(.hidden)) .page-head>div:first-child{flex:1 1 150px;min-width:0}
+body.themed:has(#view-app:not(.hidden)) .page-head .head-actions,body.themed:has(#view-app:not(.hidden)) .page-head .badge{flex:0 0 auto;white-space:nowrap;max-width:100%}
+body.themed:has(#view-app:not(.hidden)) .seg{max-width:100%;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+body.themed:has(#view-app:not(.hidden)) .seg::-webkit-scrollbar{display:none}
+body.themed:has(#view-app:not(.hidden)) .seg button{flex:0 0 auto;white-space:nowrap;scroll-snap-align:start}
+body.themed:has(#view-app:not(.hidden)) .ar-v b{font-size:clamp(14px,4.4vw,17px)}
+body.themed:has(#view-app:not(.hidden)) .ar-n b{font-size:14px}
+body.themed:has(#view-app:not(.hidden)) .ac-total{padding:14px 14px 12px}
+body.themed:has(#view-app:not(.hidden)) .ac-total b{font-size:clamp(22px,7vw,28px)}
+body.themed:has(#view-app:not(.hidden)) .ar-v,body.themed:has(#view-app:not(.hidden)) .ar-n{min-width:0}
+body.themed:has(#view-app:not(.hidden)) .tile .tv,body.themed:has(#view-app:not(.hidden)) .tile-main .tv{font-size:clamp(15px,4.6vw,20px)}
+body.themed:has(#view-app:not(.hidden)) .t-row,body.themed:has(#view-app:not(.hidden)) .li,body.themed:has(#view-app:not(.hidden)) .acc-row{min-width:0}
+body.themed:has(#view-app:not(.hidden)) .c-desc b,body.themed:has(#view-app:not(.hidden)) .li .grow{overflow-wrap:anywhere}
+body.themed:has(#view-app:not(.hidden)) img,body.themed:has(#view-app:not(.hidden)) canvas,body.themed:has(#view-app:not(.hidden)) video{max-width:100%}
+
+/* ----- raised "glass" tiles: depth, top light, soft shadow ----- */
+body.themed:has(#view-app:not(.hidden)) .svc .ic,body.themed:has(#view-app:not(.hidden)) .svc button .ic,body.themed:has(#view-app:not(.hidden)) .svc.pay button .ic,
+body.themed:has(#view-app:not(.hidden)) .mf .ic,body.themed:has(#view-app:not(.hidden)) .mf button .ic,
+body.themed:has(#view-app:not(.hidden)) .dk-ic,body.themed:has(#view-app:not(.hidden)) .dock button .dk-ic,
+body.themed:has(#view-app:not(.hidden)) .as-ic,body.themed:has(#view-app:not(.hidden)) .dr-group button .ic{
+  position:relative;overflow:hidden;isolation:isolate;
+  background:linear-gradient(160deg,#FFFFFF 0%,#DDF1F6 55%,#C2E5EF 100%)!important;
+  border:1px solid #A9D5DF!important;
+  box-shadow:0 6px 12px -5px rgba(18,71,121,.32),inset 0 1px 0 #fff,inset 0 -2px 0 rgba(26,83,136,.08)!important;
+  color:#1A5388!important;
+  transition:transform .16s cubic-bezier(.2,.8,.2,1),box-shadow .2s ease,border-color .2s ease,background .2s ease,color .2s ease}
+body.themed:has(#view-app:not(.hidden)) .svc .ic svg,body.themed:has(#view-app:not(.hidden)) .mf .ic svg,body.themed:has(#view-app:not(.hidden)) .dk-ic svg,body.themed:has(#view-app:not(.hidden)) .as-ic svg,body.themed:has(#view-app:not(.hidden)) .dr-group button .ic svg{filter:drop-shadow(0 1px 1px rgba(26,83,136,.28));transition:transform .16s ease}
+/* first (primary) action: royal blue gradient */
+body.themed:has(#view-app:not(.hidden)) .svc.pay button:first-child .ic,body.themed:has(#view-app:not(.hidden)) .mf.pay button:first-child .ic,body.themed:has(#view-app:not(.hidden)) .dock button:first-child .dk-ic{
+  background:linear-gradient(160deg,#2A6AA6 0%,#1A5388 50%,#124779 100%)!important;border-color:#124779!important;color:#fff!important;
+  box-shadow:0 8px 16px -6px rgba(18,71,121,.6),inset 0 1px 0 rgba(255,255,255,.35),inset 0 -2px 0 rgba(0,0,0,.14)!important}
+body.themed:has(#view-app:not(.hidden)) .svc.pay button:first-child .ic svg,body.themed:has(#view-app:not(.hidden)) .dock button:first-child .dk-ic svg{filter:drop-shadow(0 1px 1px rgba(0,0,0,.3))}
+/* keep the outer button flat so only the tile reads as raised */
+body.themed:has(#view-app:not(.hidden)) .svc button,body.themed:has(#view-app:not(.hidden)) .svc.pay button{background:transparent!important;border:0!important;box-shadow:none!important}
+body.themed:has(#view-app:not(.hidden)) .svc{background:#F2FAFD;border:1px solid #A9D5DF;border-radius:12px;padding:8px 4px}
+body.themed:has(#view-app:not(.hidden)) .svc.card-acts{padding:0}
+
+/* ----- touch: the tile shrinks a little and a sky-blue ring glows ----- */
+body.themed:has(#view-app:not(.hidden)) .fx-buzz{animation:none!important}
+body.themed:has(#view-app:not(.hidden)) .fx-rip{background:radial-gradient(circle,rgba(85,185,237,.65),rgba(85,185,237,.25) 55%,rgba(85,185,237,0) 72%)!important;z-index:0}
+body.themed:has(#view-app:not(.hidden)) .ic svg,body.themed:has(#view-app:not(.hidden)) .dk-ic svg,body.themed:has(#view-app:not(.hidden)) .as-ic svg{position:relative;z-index:1}
+body.themed:has(#view-app:not(.hidden)) button:active .ic,body.themed:has(#view-app:not(.hidden)) button.is-touched .ic,body.themed:has(#view-app:not(.hidden)) button:active .dk-ic,body.themed:has(#view-app:not(.hidden)) button.is-touched .dk-ic,body.themed:has(#view-app:not(.hidden)) button:active .as-ic,body.themed:has(#view-app:not(.hidden)) button.is-touched .as-ic,
+body.themed:has(#view-app:not(.hidden)) .acc-row:active .as-ic,body.themed:has(#view-app:not(.hidden)) .acc-row.is-touched .as-ic{
+  transform:scale(.92);border-color:#55B9ED!important;
+  background:linear-gradient(160deg,#F4FBFE 0%,#CDEBF6 55%,#9BD7F0 100%)!important;color:#124779!important;
+  box-shadow:0 0 0 2px #55B9ED,0 0 0 6px rgba(85,185,237,.28),0 8px 18px -4px rgba(85,185,237,.7),inset 0 1px 0 #fff!important}
+body.themed:has(#view-app:not(.hidden)) .svc.pay button:first-child:active .ic,body.themed:has(#view-app:not(.hidden)) .svc.pay button:first-child.is-touched .ic,body.themed:has(#view-app:not(.hidden)) .dock button:first-child:active .dk-ic,body.themed:has(#view-app:not(.hidden)) .dock button:first-child.is-touched .dk-ic{
+  background:linear-gradient(160deg,#3E86C6,#1A5388)!important;color:#fff!important;border-color:#8FD3F4!important}
+body.themed:has(#view-app:not(.hidden)) button:active .ic svg,body.themed:has(#view-app:not(.hidden)) button.is-touched .ic svg,body.themed:has(#view-app:not(.hidden)) button:active .dk-ic svg,body.themed:has(#view-app:not(.hidden)) button.is-touched .dk-ic svg{transform:scale(1.08)}
+body.themed:has(#view-app:not(.hidden)) .svc button:active,body.themed:has(#view-app:not(.hidden)) .svc button.is-touched,body.themed:has(#view-app:not(.hidden)) .dock button:active,body.themed:has(#view-app:not(.hidden)) .dock button.is-touched{transform:none}
+body.themed:has(#view-app:not(.hidden)) .svc button:active .ic{transition-duration:.06s}
+/* other tappable controls */
+body.themed:has(#view-app:not(.hidden)) .btn,body.themed:has(#view-app:not(.hidden)) .slit button,body.themed:has(#view-app:not(.hidden)) .acc-chip,body.themed:has(#view-app:not(.hidden)) .hide-btn,body.themed:has(#view-app:not(.hidden)) .seg button,body.themed:has(#view-app:not(.hidden)) .icon-btn,body.themed:has(#view-app:not(.hidden)) .opt-card,body.themed:has(#view-app:not(.hidden)) .scam-banner,body.themed:has(#view-app:not(.hidden)) .acc-row,body.themed:has(#view-app:not(.hidden)) .nav button,body.themed:has(#view-app:not(.hidden)) .dr-group button,body.themed:has(#view-app:not(.hidden)) .bottom-nav button,body.themed:has(#view-app:not(.hidden)) .card-acts button,body.themed:has(#view-app:not(.hidden)) .t-row{
+  transition:transform .15s cubic-bezier(.2,.8,.2,1),box-shadow .2s ease,background .2s ease,border-color .2s ease,color .2s ease}
+body.themed:has(#view-app:not(.hidden)) .btn:active,body.themed:has(#view-app:not(.hidden)) .btn.is-touched,body.themed:has(#view-app:not(.hidden)) .slit button:active,body.themed:has(#view-app:not(.hidden)) .acc-chip:active,body.themed:has(#view-app:not(.hidden)) .hide-btn:active,body.themed:has(#view-app:not(.hidden)) .seg button:active,body.themed:has(#view-app:not(.hidden)) .icon-btn:active,body.themed:has(#view-app:not(.hidden)) .opt-card:active,body.themed:has(#view-app:not(.hidden)) .opt-card.is-touched,body.themed:has(#view-app:not(.hidden)) .scam-banner:active{
+  transform:scale(.96)!important;box-shadow:0 0 0 2px #55B9ED,0 0 0 5px rgba(85,185,237,.25)!important}
+body.themed:has(#view-app:not(.hidden)) .btn-gold:active,body.themed:has(#view-app:not(.hidden)) .btn-gold.is-touched{background:#1A5388!important}
+body.themed:has(#view-app:not(.hidden)) .acc-row:active,body.themed:has(#view-app:not(.hidden)) .acc-row.is-touched,body.themed:has(#view-app:not(.hidden)) .t-row:active,body.themed:has(#view-app:not(.hidden)) .dr-group button:active,body.themed:has(#view-app:not(.hidden)) .nav button:active,body.themed:has(#view-app:not(.hidden)) .card-acts button:active{background:#DDF1F6!important;transform:scale(.99)}
+body.themed:has(#view-app:not(.hidden)) .bottom-nav button:active svg,body.themed:has(#view-app:not(.hidden)) .bottom-nav button.is-touched svg{transform:scale(.86);color:#55B9ED}
+body.themed:has(#view-app:not(.hidden)) .bottom-nav button svg{transition:transform .15s ease,color .15s ease}
+body.themed:has(#view-app:not(.hidden)) .nav-scan:active .scan-orb,body.themed:has(#view-app:not(.hidden)) .nav-scan.is-touched .scan-orb{transform:scale(.92);box-shadow:0 0 0 3px #55B9ED,0 0 0 8px rgba(85,185,237,.28)!important}
+@media (hover:hover){
+  body.themed:has(#view-app:not(.hidden)) .svc button:hover .ic,body.themed:has(#view-app:not(.hidden)) .mf button:hover .ic,body.themed:has(#view-app:not(.hidden)) .dock button:hover .dk-ic{transform:translateY(-2px);border-color:#55B9ED!important;box-shadow:0 10px 18px -6px rgba(26,83,136,.4),inset 0 1px 0 #fff!important}
+  body.themed:has(#view-app:not(.hidden)) .svc button:hover{background:transparent!important}
+}
+@media (prefers-reduced-motion:reduce){body.themed:has(#view-app:not(.hidden)) .fx-rip{display:none!important}body.themed:has(#view-app:not(.hidden)) button:active .ic,body.themed:has(#view-app:not(.hidden)) button.is-touched .ic{transform:none}}
+body.themed:has(#view-app:not(.hidden)) .page-head .badge{position:static!important;display:inline-block!important;transform:none!important;min-width:0!important;width:auto!important;height:auto!important;margin:0!important;font-size:12px;line-height:1.3;background:#124779!important;color:#fff!important;padding:5px 11px!important}
+@media (min-width:700px) and (max-width:1099px){
+  body.themed:has(#view-app:not(.hidden)) .dash{column-gap:22px}
+  body.themed:has(#view-app:not(.hidden)) .nav button,body.themed:has(#view-app:not(.hidden)) .logout{font-size:0!important;gap:0!important;justify-content:center;padding:11px 0!important}
+  body.themed:has(#view-app:not(.hidden)) .nav button svg,body.themed:has(#view-app:not(.hidden)) .logout svg{width:20px;height:20px}
+  body.themed:has(#view-app:not(.hidden)) .nav-label,body.themed:has(#view-app:not(.hidden)) .sb-head .lg-txt,body.themed:has(#view-app:not(.hidden)) .side-user>div:last-child{display:none!important}
+  body.themed:has(#view-app:not(.hidden)) .nav-group+.nav-group{margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.14)}
+  body.themed:has(#view-app:not(.hidden)) .nav button[aria-current="page"]::before{left:-8px}
+  body.themed:has(#view-app:not(.hidden)) .sb-head{padding:12px 0;display:grid;place-items:center}
+  body.themed:has(#view-app:not(.hidden)) .nav-scroll{padding:8px 8px}
+  body.themed:has(#view-app:not(.hidden)) .side-user{justify-content:center;padding:4px 0}
+}
+@media (min-width:1100px){body.themed:has(#view-app:not(.hidden)) .dash{column-gap:24px}}
 </style>
 </head>
 
@@ -2653,56 +2966,58 @@ body.themed:has(#view-app:not(.hidden)) [data-go]:focus-visible { @apply outline
 <!-- SVG ICONS FOR AUTH -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
-    <symbol id="i-list" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></symbol>
-    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h15l-3.5-3.5M20 16H5l3.5 3.5"/></symbol>
-    <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v11a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20"/><path d="M6 15h4"/></symbol>
     <symbol id="i-bars" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
-    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></symbol>
-    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
-    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4M6.3 6.4A17 17 0 0 0 2 12s3.6 7 10 7c1.7 0 3.2-.4 4.5-1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
-    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7zM10 20a2 2 0 0 0 4 0"/></symbol>
-    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h4M16 8l4 4-4 4M20 12H9"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.53 13.53 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/><path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
-    <symbol id="i-bill" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></symbol>
-    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
-    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-3-7z"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
-    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></symbol>
-    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></symbol>
-    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 21h18"/></symbol>
-    <symbol id="i-wire" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.5 3.5 3.5 14.5 0 18M12 3c-3.5 3.5-3.5 14.5 0 18"/></symbol>
-    <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
-    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.4"/></symbol>
-    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M7.5 12h9"/></symbol>
-    <symbol id="i-cheque" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6 10h6M6 14h3M15 14h3"/></symbol>
-    <symbol id="i-loan" viewBox="0 0 24 24"><path d="M12 3v18M16.5 7.5C16 6 14.3 5 12 5 9.5 5 7.5 6.2 7.5 8s1.8 2.4 4.5 3 4.5 1.2 4.5 3-2 3-4.5 3c-2.4 0-4.3-1-4.8-2.6"/></symbol>
-    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
-    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></symbol>
-    <symbol id="i-coins" viewBox="0 0 24 24"><circle cx="9" cy="9" r="6"/><path d="M15 9.5A6 6 0 1 1 9.5 15"/></symbol>
-    <symbol id="i-dollar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M14.6 9.3c-.3-1-1.3-1.7-2.6-1.7-1.5 0-2.6.8-2.6 2 0 1.1 1 1.6 2.6 2 1.6.4 2.6.9 2.6 2 0 1.2-1.1 2-2.6 2-1.3 0-2.3-.7-2.6-1.7M12 5.8v1.8M12 16.4v1.8"/></symbol>
-    <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></symbol>
-    <symbol id="i-umbrella" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 18 0zM12 12v6a2 2 0 0 1-4 0M12 3V2"/></symbol>
+    <symbol id="i-bill" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 22h18"/><path d="M6 18v-7M10 18v-7M14 18v-7M18 18v-7"/><path d="m12 2 8 5H4z"/></symbol>
+    <symbol id="i-wire" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="7" width="4" height="4" rx=".6"/><rect x="13" y="7" width="4" height="4" rx=".6"/><rect x="7" y="13" width="4" height="4" rx=".6"/><path d="M14 14h3v3h-3z"/></symbol>
+    <symbol id="i-cheque" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></symbol>
+    <symbol id="i-loan" viewBox="0 0 24 24"><path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"/><path d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 16 6 6"/><circle cx="16" cy="9" r="2.9"/><circle cx="6" cy="5" r="3"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><path d="M19 5c-1.5 0-2.8 1.4-3 2-3.5-1.5-11-.3-11 5 0 1.8 0 3 2 4.5V20h4v-2h3v2h4v-4c1-.5 1.7-1 2-2h2v-4h-2c0-1-.5-1.5-1-2V5z"/><path d="M2 9v1c0 1.1.9 2 2 2h1"/><path d="M16 11h.01"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8M16 13H8M16 17H8"/></symbol>
+    <symbol id="i-coins" viewBox="0 0 24 24"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h1v4"/><path d="m16.71 13.88.7.71-2.82 2.82"/></symbol>
+    <symbol id="i-dollar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></symbol>
+    <symbol id="i-umbrella" viewBox="0 0 24 24"><path d="M22 12a10.06 10.06 0 0 0-20 0z"/><path d="M12 12v8a2 2 0 0 0 4 0"/><path d="M12 2v1"/></symbol>
     <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
-    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
-    <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
-    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></symbol>
-    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></symbol>
-    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
-    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-5.5 6.5-5.5s6.5 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c2.2.6 3.5 2.3 3.5 5.2"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+    <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></symbol>
-    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
-    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
-    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0M5.8 12.5a9.5 9.5 0 0 1 12.4 0M9.2 16a5 5 0 0 1 5.6 0"/><circle cx="12" cy="19.2" r=".7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.86a10 10 0 0 1 14 0"/><path d="M8.5 16.43a5 5 0 0 1 7 0"/></symbol>
     <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h9M19 6h1M4 12h3M13 12h7M4 18h11M21 18h-1"/><circle cx="16" cy="6" r="2.5"/><circle cx="10" cy="12" r="2.5"/><circle cx="18" cy="18" r="2.5"/></symbol>
-    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol>
-    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 7h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM4 7V6a2 2 0 0 1 2-2h10v3M16 13.5h4v3h-4a1.5 1.5 0 0 1 0-3z"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 9 5-9 5-9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol>
+
 
     <symbol id="i-mark" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#4582B3"/><path d="M9 29V11l11 12 11-12v18" fill="none" stroke="#0F293E" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   </defs>
@@ -3398,10 +3713,21 @@ async function saveBin(env, data) {
 }
 /** read -> change -> write, so agent/customer actions never overwrite each other's data wholesale */
 async function mutate(env, fn) {
-  const data = await loadBin(env);
-  const out = await fn(data);
-  await saveBin(env, data);
-  return out;
+  for (let attempt = 0; attempt < 4; attempt++) {
+    const data = await loadBin(env);
+    const baseRev = data.meta.rev;
+    const out = await fn(data);
+    /* the agent portal writes to this same database: if it changed while we worked, redo the change on the fresh copy instead of overwriting the agent's work */
+    let moved = false;
+    try {
+      const r = await fetch(BIN(env) + '/latest', { headers: { 'X-Access-Key': env.JSONBIN_KEY, 'X-Bin-Meta': 'false' } });
+      if (r.ok) { const j = await r.json(); const cur = normalize(j && j.record && !j.customers ? j.record : j); moved = cur.meta.rev !== baseRev; }
+    } catch (e) { /* cannot check: fall through and save */ }
+    if (moved) { await new Promise(res => setTimeout(res, 250 * (attempt + 1))); continue; }
+    await saveBin(env, data);
+    return out;
+  }
+  throw bad('The system is busy right now. Please try again in a moment.', 409);
 }
 
 /* ---------- shared business logic (mirrors the admin site) ---------- */
@@ -3719,7 +4045,7 @@ async function route(env, req, url, body) {
         } else if (k === 'walletReplies') {
           const w = d.walletRequests.find(x => x.id === rid); if (!w) throw bad('Request not found.', 404);
           const c = assigned(d, a, w.customerId); if (!resp) throw bad('Write a reply.');
-          sendMsg(d, who, c, 'Your crypto wallet address request', resp, 'wallet_reply'); w.status = 'replied'; w.repliedAt = now();
+          sendMsg(d, who, c, 'Your crypto wallet address request', resp, 'wallet_reply'); w.status = 'replied'; w.repliedAt = now(); w.replyMessage = resp; w.repliedBy = a.id; if (body.address) w.addressProvided = String(body.address).trim().slice(0, 300);
           audit(d, 'agent', a.id, 'agent_wallet_reply', 'Replied to wallet request from ' + c.name, c.id);
         } else if (k === 'approveChanges') {
           const ch = d.pendingChanges.find(x => x.id === rid && x.changeType === 'txPin'); if (!ch) throw bad('Request not found.', 404);
@@ -3774,7 +4100,8 @@ async function route(env, req, url, body) {
         messages: d.messages.filter(x => x.toType === 'customer' && x.toId === c.id).slice(0, 100),
         chats: d.chats.filter(x => x.customerId === c.id).slice(-100),
         pendingTransfers: d.pendingTransfers.filter(t => t.fromCustomerId === c.id), payees:c.payees||[], scheduledBills:c.scheduledBills||[], savingsGoals:c.savingsGoals||[], cryptoHoldings:c.cryptoHoldings||{}, cryptoActivity:c.cryptoActivity||[], savingsBalance:Number(c.savingsBalance)||0,
-        customBankOptions: d.customBankOptions || []
+        customBankOptions: d.customBankOptions || [],
+        walletRequests: (d.walletRequests || []).filter(w => w.customerId === c.id).slice(0, 100)
       };
     }
     if (path === '/customer/financial-action' && m === 'POST') {
@@ -3886,6 +4213,22 @@ async function route(env, req, url, body) {
         return {ok:true,request:req};
       });
     }
+    if (path === '/customer/wallet-request' && m === 'POST') {
+      return mutate(env, d => {
+        const c = liveC(d); d.walletRequests = d.walletRequests || [];
+        const sym = String(body.sym || '').slice(0, 12), coin = String(body.coin || sym).slice(0, 60), network = String(body.network || '').slice(0, 80);
+        if (!sym) throw bad('Choose a coin.');
+        const dup = d.walletRequests.find(x => x.customerId === c.id && x.sym === sym && x.network === network && (x.status || 'pending') === 'pending');
+        if (dup) return { ok: true, request: dup };
+        const req = { id: gid('wr'), customerId: c.id, customerName: c.name, username: c.username, accountNumber: c.accountNumber,
+          sym, coin, asset: coin, network, note: 'Requested a ' + coin + ' (' + sym + ') wallet address on ' + network,
+          timestamp: now(), status: 'pending' };
+        if (c.createdBy && c.createdBy !== 'master') req.assignedAgentId = c.createdBy;
+        d.walletRequests.unshift(req);
+        audit(d, 'customer', c.id, 'wallet_request', 'Requested ' + sym + ' wallet address (' + network + ')', c.id);
+        return { ok: true, request: req };
+      });
+    }
     if (path === '/customer/lookup-bank' && m === 'POST') {
       const d = await loadBin(env);
       const rt = String(body.routing || '').replace(/\D/g, ''), ac = String(body.account || '').replace(/\D/g, '');
@@ -3958,7 +4301,7 @@ async function route(env, req, url, body) {
 const db = { users: {}, current: null };
 const STATES = ["AL","AK","AZ","AR","CA","CO","CT","DE","FL","GA","HI","ID","IL","IN","IA","KS","KY","LA","ME","MD","MA","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NM","NY","NC","ND","OH","OK","OR","PA","RI","SC","SD","TN","TX","UT","VT","VA","WA","WV","WI","WY","DC"];
 const daysAgo = n => { const t = new Date(); t.setDate(t.getDate() - n); t.setHours(12,0,0,0); return t; };
-const CAT_COLORS = {Housing:'#70AFE3',Groceries:'#5FDDA6',Utilities:'#7FBDF0',Transport:'#F0997F',Entertainment:'#9CCAF0',Dining:'#6EB2EA',Bills:'#4FC3C9',Transfers:'#A9AFBB',Fees:'#E88CA8','Top-up':'#8ED081',Crypto:'#4195D9',Shopping:'#E58FD0',Other:'#9FA5B3'};
+const CAT_COLORS = {Housing:'#1A5388',Groceries:'#5FDDA6',Utilities:'#7FBDF0',Transport:'#F0997F',Entertainment:'#9CCAF0',Dining:'#6EB2EA',Bills:'#4FC3C9',Transfers:'#A9AFBB',Fees:'#E88CA8','Top-up':'#8ED081',Crypto:'#4195D9',Shopping:'#E58FD0',Other:'#9FA5B3'};
 function newUserShell(o){
   return Object.assign({
     card:{no:'',locked:false,limit:2500,hasPin:true,alerts:true,online:true,intl:false,atm:true,contactless:true,virtual:null},
@@ -3993,6 +4336,7 @@ function mapRemoteCustomer(payload, existing){
   const txns=(payload.transactions||[]).map((t,i)=>{const ty=String(t.type||'').toLowerCase(); const incoming=['credit','transfer_in','deposit'].includes(ty); const amount=Number(t.amount)||0; const nameTxt=t.note||t.description||t.type||'Account activity'; return {id:t.id||('remote-'+i),date:new Date(t.timestamp||Date.now()),name:nameTxt,cat:incoming?'Income':(ty.includes('transfer')?'Transfers':'Other'),amt:incoming?amount:-amount,acc:t.acct==='sav'?'sav':'chk',internal:!!t.internal,ref:t.reference||t.id||'—',status:t.status||'completed',pending:!!t.pending,type:ty,toName:t.toName||'',toAccount:t.toAccount||'',fromName:t.fromName||'',fromAccount:t.fromAccount||'',memo:t.memo||'',balanceAfter:(t.balanceAfter===undefined||t.balanceAfter===null)?null:Number(t.balanceAfter),counterAcct:t.counterAcct||'',txId:t.id||''};});
   const msgs=(payload.messages||[]).map(m=>({id:m.id,subject:m.subject||'Message from Ace Financial',body:m.body||'',date:new Date(m.timestamp||Date.now()),read:!!m.read,from:m.fromName||'Ace Financial'}));
   const shell=newUserShell(Object.assign({},old,{id:c.id,username:c.username||old.username,password:old.password||'',first,last,email:c.email||'',phone:c.phone||'',street:c.address||'',city:'',state:'',zip:'',acctType:c.accountType||'Checking',accounts:[account,{id:'sav',type:'Savings',no:String((parseInt(String(c.accountNumber||'').replace(/\D/g,''),10)||100000)+1),balance:Number(c.savingsBalance)||0,apy:0,opened:new Date()}],txns,messages:msgs,payees:payload.payees||c.payees||old.payees||[],scheduled:payload.scheduledBills||c.scheduledBills||old.scheduled||[],goals:payload.savingsGoals||c.savingsGoals||old.goals||[],wallet:{holdings:payload.cryptoHoldings||c.cryptoHoldings||old.wallet?.holdings||{},activity:(payload.cryptoActivity||c.cryptoActivity||old.wallet?.activity||[]).map(x=>Object.assign({},x,{date:new Date(x.date||x.timestamp||Date.now())}))},card:Object.assign(newUserShell({}).card,{no:'',locked:c.status==='frozen',active:!!c.cardActive,activationRequested:!!c.cardActivationRequested,activationStatus:c.cardActivationStatus||'inactive'}),serverStatus:c.status||'active',serverRestriction:c.restriction||null,serverReason:String(c.restrictionReason||c.freezeReason||''),heldOutgoing:Number(c.heldOutgoing)||0,remote:true,joined:c.joined||''}));
+  shell.walletRequests=(payload.walletRequests||[]).map(w=>{const st=String(w.status||'pending').toLowerCase(); return {id:w.id,sym:w.sym||'',coin:w.coin||w.asset||'',network:w.network||'',time:w.timestamp,status:st==='replied'?(w.addressProvided?'Ready':'Replied'):(st==='closed'?'Closed':'Pending'),address:w.addressProvided||'',reply:w.replyMessage||'',closed:st==='closed'};});
   return shell;
 }
 let remoteSig='', remotePendingRender=false;
@@ -4720,7 +5064,7 @@ function receipt(title, rows, pre, ref, hold){
 /* ---------- Documents: receipts, statements, letters (drawn on canvas, saved as PDF or image) ---------- */
 /* Set to false only when this is a real, licensed bank connected to a live backend. Controls the notice printed on receipts, statements and letters. */
 const DW = 1000, DH = 1414, DS = 2;
-const DC = {deep:'#081520', green:'#0C2132', green2:'#13344F', gold:'#3A7FB8', goldL:'#70AFE3', ink:'#0F1D29', mute:'#5E636F', line:'#D7E2EB', tint:'#F6FAFD', ok:'#0F7A56'};
+const DC = {deep:'#0B2F52', green:'#124779', green2:'#1A5388', gold:'#2A6AA6', goldL:'#8CC4DD', ink:'#0F1D29', mute:'#5E636F', line:'#D7E2EB', tint:'#F6FAFD', ok:'#0F7A56'};
 const DF = {sans:'"Fira Sans", Arial, sans-serif', serif:'Gelasio, Georgia, serif'};
 let docLogo = null;
 async function docReady(){
@@ -7398,8 +7742,7 @@ const WALLET_NETWORKS = {
 const wreqs = () => (me().walletRequests = me().walletRequests || []);
 async function sendWalletRequest(req){
   window.dispatchEvent(new CustomEvent('wallet-request', {detail:req}));
-  if(!ADMIN_ENDPOINT) return true;
-  try{ const r = await fetch(ADMIN_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(req)}); return r.ok; }
+  try{ const out = await remoteCall('/customer/wallet-request','POST',{sym:req.sym,coin:req.coin,network:req.network}); if(out && out.request) req.id = out.request.id; return true; }
   catch(e){ return false; }
 }
 function receiveWalletAddress(requestId, address){
@@ -7410,12 +7753,16 @@ function receiveWalletAddress(requestId, address){
   return false;
 }
 function coinSheet(sym){
-  const c = COIN[sym], nets = WALLET_NETWORKS[sym] || ['Native network'], prev = wreqs().find(r => r.sym === sym && !r.closed);
-  let wallet;
-  if(prev && prev.status === 'Ready') wallet = `<div class="cs-opt"><b>Your ${c.s} wallet address</b><p>${esc(prev.network)}</p><div class="cs-addr"><code>${esc(prev.address)}</code><button class="btn btn-line btn-sm" data-copy="${esc(prev.address)}">Copy</button></div></div>`;
-  else if(prev) wallet = `<div class="cs-opt"><b>Wallet request sent successfully</b><p>Reference ${esc(prev.id)} on ${esc(prev.network)}. Your ${c.s} wallet address will appear here as soon as Ace Financial sends it to you.</p><span class="tag warn">Pending</span></div>`;
-  else wallet = `<div class="cs-opt"><b>Request a ${c.s} wallet</b><p>Need an address to receive ${esc(c.n)}? Send a request and Ace Financial will provide one.</p>
-      ${F('cs-net','Network', S('cs-net', nets.map(n => `<option>${esc(n)}</option>`).join('')))}
+  const c = COIN[sym], nets = WALLET_NETWORKS[sym] || ['Native network'], open = wreqs().filter(r => r.sym === sym && !r.closed);
+  const card = prev => {
+    if(prev.status === 'Ready') return `<div class="cs-opt"><b>Your ${c.s} wallet address</b><p>${esc(prev.network)}</p><div class="cs-addr"><code>${esc(prev.address)}</code><button class="btn btn-line btn-sm" data-copy="${esc(prev.address)}">Copy</button></div>${prev.reply ? `<p class="hint">${esc(prev.reply)}</p>` : ''}</div>`;
+    if(prev.status === 'Replied') return `<div class="cs-opt"><b>Ace Financial has replied</b><p>${esc(prev.network)}</p><p>${esc(prev.reply || 'Please check your Mail for the reply to your wallet request.')}</p><span class="tag ok">Replied</span></div>`;
+    return `<div class="cs-opt"><b>Wallet request sent successfully</b><p>Reference ${esc(prev.id)} on ${esc(prev.network)}. Your ${c.s} wallet address will appear here as soon as Ace Financial sends it to you.</p><span class="tag warn">Pending</span></div>`;
+  };
+  const left = nets.filter(n => !open.some(r => r.network === n));
+  let wallet = open.map(card).join('');
+  if(left.length) wallet += `<div class="cs-opt"><b>${open.length ? 'Need another network?' : 'Request a ' + c.s + ' wallet'}</b><p>${open.length ? 'Request an address on a different network.' : 'Need an address to receive ' + esc(c.n) + '? Send a request and Ace Financial will provide one.'}</p>
+      ${F('cs-net','Network', S('cs-net', left.map(n => `<option>${esc(n)}</option>`).join('')))}
       <button class="btn btn-line btn-block" id="cs-req">Request wallet address</button></div>`;
   modal(`<div class="cs-head">${coinIcon(sym, 52)}<div><h3>${esc(c.n)}</h3><span>${c.s} · ${wMoney(c.p, true)} ${chgPill(c.d)}</span></div></div>
     <div class="cs-opt"><b>Buy with your account</b><p>Use money from your checking account. A 0.5% fee applies.</p><button class="btn btn-gold btn-block" id="cs-buy">Buy ${c.s}</button></div>
@@ -7428,7 +7775,7 @@ function coinSheet(sym){
     const u = me(), req = {id:'WR' + Math.floor(Math.random() * 9e6 + 1e6), user:u.username, name:u.first + ' ' + u.last, email:u.email, sym, coin:c.n, network:val('cs-net'), time:new Date().toISOString(), status:'Pending'};
     const ok = await sendWalletRequest(req);
     if(!ok){ rq.disabled = false; rq.textContent = 'Request wallet address'; toast('The request could not be sent. Try again.'); return; }
-    wreqs().unshift(req); toast('Your wallet request has been sent successfully. Ace Financial will send you your wallet shortly.'); coinSheet(sym); if(ui.page === 'wallet') render();
+    wreqs().unshift(req); toast('Your wallet request has been sent successfully. Ace Financial will send you your wallet shortly.'); coinSheet(sym); if(ui.page === 'wallet') render(); refreshRemoteCustomer(false);
   };
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-coin]'); if(b) coinSheet(b.dataset.coin); });
@@ -7794,6 +8141,32 @@ window.addEventListener('keydown', e => { if(e.key === 'Enter' && e.target && e.
     if(e.target.closest('.adm')) return;
     if(e.target.closest(SEL)){ try{ if(navigator.vibrate) navigator.vibrate(14); }catch(_){} }
   }, true);
+})();
+
+
+/* ---------- Touch feel: ring that glows and lingers, plus a sky-blue ripple ---------- */
+(() => {
+  const SEL = 'button:not([disabled]),.btn:not([disabled]),.opt-card,.scam-banner';
+  const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hold = new WeakMap();
+  const lift = b => { clearTimeout(hold.get(b)); hold.set(b, setTimeout(() => b.classList.remove('is-touched'), 650)); };
+  document.addEventListener('pointerdown', e => {
+    if(!document.getElementById('view-app') || document.getElementById('view-app').classList.contains('hidden')) return;
+    const b = e.target.closest(SEL); if(!b || !b.closest('#view-app,.drawer,.flow,dialog,.bottom-nav')) return;
+    b.classList.add('is-touched'); clearTimeout(hold.get(b));
+    if(reduce) return;
+    const host = b.querySelector('.ic,.dk-ic,.as-ic') || b;
+    const cs = getComputedStyle(host); if(cs.position === 'static') host.style.position = 'relative';
+    const r = host.getBoundingClientRect(), d = Math.max(r.width, r.height) * 2.4;
+    const i = document.createElement('i'); i.className = 'fx-rip';
+    i.style.cssText = 'left:' + (host === b ? e.clientX - r.left : r.width / 2) + 'px;top:' + (host === b ? e.clientY - r.top : r.height / 2) + 'px;width:' + d + 'px;height:' + d + 'px';
+    if(host === b && cs.overflow === 'visible') host.classList.add('fx-host');
+    host.appendChild(i); setTimeout(() => i.remove(), 600);
+  }, {passive:true});
+  ['pointerup','pointercancel','pointerleave'].forEach(t => document.addEventListener(t, e => {
+    const b = e.target.closest && e.target.closest('.is-touched'); if(b) lift(b);
+  }, {passive:true, capture:true}));
+  document.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' '){ const b = e.target.closest && e.target.closest(SEL); if(b){ b.classList.add('is-touched'); lift(b); } } });
 })();
 
 /* ================= Start ================= */
