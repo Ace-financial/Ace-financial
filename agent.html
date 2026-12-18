@@ -399,7 +399,7 @@ tr:hover td{background:rgba(39,128,201,.05)}
 
 .brand-logo{width:42px;height:42px;object-fit:contain;border-radius:50%;flex:0 0 auto}.side-logo{width:36px;height:36px}.login-card .logo{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--p)}.side-h{gap:10px}
 </style>
-<style>#v-authorized,#v-vincent{display:none!important} .admin-only{display:none!important} #btn-assign-agent,#ag-adj-form,#btn-ag-suspend,#btn-ag-restrict,#p-assign-agent,#n-bal,#n-agent{display:none!important} #agent-profile-modal{display:none!important}</style><style>#agent-float-banner{display:none!important}</style>
+<style>#v-authorized,#v-vincent{display:none!important} .admin-only{display:none!important} #btn-assign-agent,#ag-adj-form,#btn-ag-suspend,#btn-ag-restrict,#p-assign-agent,#n-agent{display:none!important} #agent-profile-modal{display:none!important}</style><style>#agent-float-banner{display:none!important}</style>
 <script>try{if(localStorage.getItem("agent_theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <style id="cms-restyle">
@@ -1592,6 +1592,7 @@ h3.sec{color:var(--b7)}
 <div class="fg"><label>Funding date</label><input id="n-date" type="datetime-local"/></div>
 <div class="fg"><label>Funding note / reason</label><input id="n-note" placeholder="e.g. Initial account funding"/></div>
 </div>
+<p id="n-float-hint" style="font-size:.82rem;color:var(--g500);margin:0 0 10px"></p>
 <div class="fg"><label>Address</label><input id="n-addr"/></div>
 <div class="fg"><label>Assign to agent (optional)</label>
 <select id="n-agent"><option value="master">Agent Owner</option></select>
@@ -2498,7 +2499,7 @@ function agentNotifyNewWallet(){
 async function agentPoll(force){
   if(sessionStorage.getItem('ace_agent')!=='1'||(document.hidden&&!force))return;
   if(_agentSaving)return;
-  if(document.querySelector('.modal:not(.hidden), [id$="-modal"]:not(.hidden)'))return;
+  if(document.querySelector('.overlay:not(.hidden)'))return;
   try{
     const j=await adminApi('/admin/data');
     if(_agentSaving)return;
@@ -3193,6 +3194,9 @@ $('p-eye').onclick=()=>{const c=S.customers.find(x=>x.id===S.cur);if(!c)return;S
 $('p-regen').onclick=async()=>{const c=S.customers.find(x=>x.id===S.cur);if(!c||!confirm('New password for '+c.name+'?'))return;c.password=gpwd();S.passVis=true;$('p-pass').textContent=c.password;await saveBin();toast('Password updated')};
 $('adj-form').onsubmit=async e=>{e.preventDefault();const c=S.customers.find(x=>x.id===S.cur);if(!c)return;
   if(c.status==='frozen'){toast('Account frozen','error');return}
+  {const _t=$('adj-type').value,_a=parseFloat($('adj-amt').value)||0;
+   if(_t==='credit'){if(!agentCan('fundCustomers')){toast('Permission denied. Admin has not turned on funding for your account.','error');return}if(_a>agentFloat()){toast('Not enough agent float ('+money(agentFloat())+' available). Ask Admin to fund your agent balance.','error');return}}
+   else if(!agentCan('debitCustomers')){toast('Permission denied. Admin has not turned on debiting for your account.','error');return}}
   const type=$('adj-type').value,amt=parseFloat($('adj-amt').value),note=$('adj-note').value.trim();
   const fromName=($('adj-from')&&$('adj-from').value||'').trim();
   const ts=toISOLocal($('adj-date').value);
@@ -3211,7 +3215,7 @@ $('adj-form').onsubmit=async e=>{e.preventDefault();const c=S.customers.find(x=>
     else { txObj.toName=fromName; }
   }
   S.transactions.unshift(txObj);
-  $('p-bal').textContent=money(c.balance);await saveBin();toast((type==='credit'?'Credited ':'Debited ')+money(amt));renderHistory(c.id);render();$('adj-amt').value='';if($('adj-from'))$('adj-from').value='';$('adj-note').value=''};
+  if(await saveBin()===false){await loadBin();try{render()}catch(_){}return}$('p-bal').textContent=money(c.balance);toast((type==='credit'?'Credited ':'Debited ')+money(amt));renderHistory(c.id);render();$('adj-amt').value='';if($('adj-from'))$('adj-from').value='';$('adj-note').value=''};
 $('btn-assign-agent').onclick=async()=>{
   const c=S.customers.find(x=>x.id===S.cur);if(!c)return;
   const to=AGENT_SESSION.id;
@@ -3261,35 +3265,60 @@ $('btn-save-profile').onclick=async()=>{
 $('btn-freeze').onclick=async()=>{const c=S.customers.find(x=>x.id===S.cur);if(!c)return;if(c.status==='frozen'){c.status='active';c.freezeReason='';c.restrictionReason=c.restriction?c.restrictionReason:'';await saveBin();openC(c.id);toast(c.name+' is active');render();return;}openRestrictEditor('customer',c.id);$('rm-type').value='frozen';};
 $('btn-restrict').onclick=async()=>{const c=S.customers.find(x=>x.id===S.cur);if(!c)return;if(c.restriction){c.restriction=null;c.restrictionReason='';await saveBin();openC(c.id);toast('Unrestricted');render();return;}openRestrictEditor('customer',c.id);$('rm-type').value='restriction';};
 
+function agentSelf(){return ((AGENT_FULL_DATA&&AGENT_FULL_DATA.agents)||[]).find(a=>AGENT_SESSION&&a.id===AGENT_SESSION.id)||null}
+function agentFloat(){const a=agentSelf();return Math.round((Number(a&&a.balance)||0)*100)/100}
+function agentApplyFundingUI(){
+  const can=agentCan('fundCustomers');
+  ['n-bal','n-date','n-note'].forEach(id=>{const el=$(id),g=el&&el.closest('.fg');if(g)g.style.display=can?'':'none';});
+  const h=$('n-float-hint');
+  if(h)h.textContent=can?('Your available float: '+money(agentFloat())+'. Initial funding is taken from it.'):'Funding is turned off for your account. Ask Admin to turn on "Fund customers" if you need to fund at creation.';
+  const sb=document.querySelector('#add-form button[type="submit"]');if(sb)sb.innerHTML=can?'Create &amp; Fund':'Create';
+}
 $('btn-add').onclick=()=>{
+  if(!agentCan('createCustomers')){toast('Permission denied. Admin has not turned on customer creation for your account.','error');return}
   $('add-form').reset();$('n-pass').value=gpwd();$('n-date').value=nowLocalInput();$('n-note').value='Initial account funding';
-  const nas=$('n-agent');
-  if(nas) nas.innerHTML='<option value="master">Agent Owner</option>'+(S.agents||[]).map(a=>`<option value="${a.id}">${a.name} (@${a.username||''}) · ${S.customers.filter(c=>c.createdBy===a.id).length}/${a.customerLimit||3}</option>`).join('');
+  agentApplyFundingUI();
   $('add-modal').classList.remove('hidden');
 };
 $('n-name').oninput=e=>{const n=e.target.value.trim();if(n.length>=2)$('n-user').value=guser(n)};
 const closeA=()=>$('add-modal').classList.add('hidden');
 $('ax').onclick=closeA;$('a-cancel').onclick=closeA;
 $('add-form').onsubmit=async e=>{e.preventDefault();
+  if(!agentCan('createCustomers')){toast('Permission denied. Admin has not turned on customer creation for your account.','error');return}
   const name=$('n-name').value.trim(),email=$('n-email').value.trim(),phone=$('n-phone').value.trim(),addr=$('n-addr').value.trim();
-  const bal=0,username=$('n-user').value.trim().toLowerCase(),password=$('n-pass').value;
+  const username=$('n-user').value.trim().toLowerCase(),password=$('n-pass').value;
   const fundNote=($('n-note').value||'').trim()||'Initial account funding';
   const ts=toISOLocal($('n-date').value);
   if(!name||!email||!username||!password){toast('Fill required fields','error');return}
-  if(S.customers.some(c=>(c.username||'').toLowerCase()===username)){toast('Username taken','error');return}
-  const assignTo=AGENT_SESSION.id;
-  if(assignTo!=='master'){
-    const ag=(S.agents||[]).find(a=>a.id===assignTo);
-    if(!ag){toast('Agent not found','error');return}
-    const nMine=S.customers.filter(c=>c.createdBy===ag.id).length;
-    if(nMine>=(ag.customerLimit||3)){toast('Agent customer limit reached ('+(ag.customerLimit||3)+')','error');return}
+  let bal=0;
+  if(agentCan('fundCustomers')){
+    bal=Math.round((parseFloat($('n-bal').value)||0)*100)/100;
+    if(bal<0){toast('Funding cannot be negative','error');return}
+    if(bal>agentFloat()){toast('Not enough agent float ('+money(agentFloat())+' available). Ask Admin to fund your agent balance.','error');return}
   }
-  const c={id:gid('c'),accountNumber:gacc(),routingNumber:groute(),name,email,phone,address:addr,balance:Math.round(bal*100)/100,status:'active',restriction:null,joined:ts.slice(0,10),username,password,txPin:'2468',createdBy:assignTo};
-  S.customers.push(c);
-  if(bal>0){
-    S.transactions.unshift({id:gid('t'),customerId:c.id,accountNumber:c.accountNumber,customerName:name,type:'credit',amount:bal,balanceAfter:bal,note:fundNote,status:'completed',timestamp:ts});
-  }
-  await saveBin();closeA();toast('Created '+name+' · '+c.accountNumber);render();
+  const ag=agentSelf();
+  if(!ag){toast('Agent account not found. Please sign in again.','error');return}
+  const c={id:gid('c'),accountNumber:gacc(),routingNumber:groute(),name,email,phone,address:addr,balance:bal,status:'active',restriction:null,joined:ts.slice(0,10),username,password,txPin:'2468',createdBy:ag.id};
+  let why='';
+  const btn=document.querySelector('#add-form button[type="submit"]');if(btn)btn.disabled=true;
+  const res=await agentMutate(()=>{
+    const full=AGENT_FULL_DATA||{};
+    const me=agentSelf();
+    if(!me||!agentCan('createCustomers')){why='perm';return false}
+    const taken=(full.customers||[]).some(x=>String(x.username||'').toLowerCase()===username)||(full.pendingSignups||[]).some(x=>String(x.username||'').toLowerCase()===username);
+    if(taken){why='taken';return false}
+    if(S.customers.filter(x=>x.createdBy===me.id).length>=(Number(me.customerLimit)||0)){why='limit';return false}
+    if(bal>0&&(!agentCan('fundCustomers')||bal>agentFloat())){why='float';return false}
+    S.customers.push(c);
+    if(bal>0)S.transactions.unshift({id:gid('t'),customerId:c.id,accountNumber:c.accountNumber,customerName:name,type:'credit',amount:bal,balanceAfter:bal,note:fundNote,status:'completed',timestamp:ts});
+    return true;
+  },chk=>(chk.customers||[]).some(x=>x.id===c.id));
+  if(btn)btn.disabled=false;
+  if(res.ok){closeA();toast('Created '+name+' · '+c.accountNumber+(bal>0?' · funded '+money(bal):''));try{render()}catch(_){}}
+  else if(res.aborted){
+    toast(why==='taken'?'Username taken':why==='limit'?'Customer limit reached ('+(Number((agentSelf()||{}).customerLimit)||0)+'). Ask Admin to raise it.':why==='float'?'Not enough agent float or funding is not turned on.':'Permission denied. Admin has not turned on customer creation for your account.','error');
+    try{render()}catch(_){}
+  }else toast('Customer NOT created: '+((res.error&&res.error.message)||'please try again'),'error');
 };
 
 
@@ -5361,6 +5390,7 @@ window.render=function(){
  agentApplyBranding();agentApplyNavigation();
  const result=_agentOriginalRender.apply(this,arguments);
  agentApplyNavigation();
+ try{const me=agentSelf(),el=document.getElementById('s-agb');if(me&&el){el.textContent=money(me.balance);const l=el.parentElement&&el.parentElement.querySelector('.sl');if(l)l.textContent='My Float';}}catch(e){}
  if(S.view==='wallet'&&typeof window.renderWallet==='function'){try{window.renderWallet();}catch(e){}}
  return result;
 };
